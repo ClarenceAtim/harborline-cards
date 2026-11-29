@@ -46,7 +46,7 @@ const itemsText = (o: StoredOrder) =>
   `\n${nonzeroTotals(o.totals, true).map(({ currency, label }) => `Total (${currency}): ${label}`).join("\n")} (shipping to be confirmed)`;
 
 export function sendSellerEmail(o: StoredOrder): Promise<SendResult> {
-  const to = process.env.SELLER_EMAIL ?? "";
+  const to = process.env.SELLER_EMAIL ?? "sales@tradingcardstore.shop";
   const c = o.customer;
   const html = `<div style="font-family:Arial,sans-serif;max-width:640px">
 <h2>New order request ${esc(o.orderNumber)}</h2>
