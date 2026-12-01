@@ -1247,6 +1247,108 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "japanese-vs-english-pokemon-cards",
+    title: "Japanese vs English Pokémon Cards: What Buyers Should Know",
+    description:
+      "Japanese and English Pokémon cards differ in more than language. Here is how sets, packs and prices compare, and how to choose the right edition.",
+    date: "2026-12-01",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      {
+        type: "p",
+        text: "If you shop for Pokémon cards online, you will quickly notice that the same artwork is often offered in more than one edition. Japanese cards sit next to English cards, and in Europe you may also see German, French, Spanish or Italian printings. These editions are related, but they are not identical products, and choosing between them is not just a matter of taste. The language, the card back, the set contents, the pack configuration and the price can all differ. This guide explains the main differences so you can buy the edition that actually fits how you collect.",
+      },
+      {
+        type: "h2",
+        text: "The language on the card",
+      },
+      {
+        type: "p",
+        text: "The most obvious difference is the language printed on the card. Japanese cards carry Japanese text, English cards carry English text, and European language editions carry the text in their own language. If you play the game or like reading card effects, attacks and flavour text, a language you read comfortably makes the hobby much more enjoyable. If you collect mainly for the artwork, language matters less, and many collectors happily keep Japanese cards in a binder for the art alone. The key point is to decide this before you buy, not after a parcel arrives. A cheaper listing is only a bargain if it is in a language you actually want to collect.",
+      },
+      {
+        type: "h2",
+        text: "The card back is different",
+      },
+      {
+        type: "p",
+        text: "Japanese Pokémon cards have a different card back design from the international editions, including English. In a binder this is easy to spot when cards from different editions sit side by side, and some collectors prefer a collection that looks uniform from the back as well as the front. For players, the back matters for a practical reason: in a deck, cards are normally expected to be indistinguishable from behind, which is why players use opaque sleeves. Whether the back matters to you depends on how you collect, but it is one of the clearest signs that Japanese and English cards are separate printings, not the same card with different text.",
+      },
+      {
+        type: "h2",
+        text: "Sets are released in Japan first",
+      },
+      {
+        type: "p",
+        text: "New Pokémon expansions typically appear in Japan before the international release. That head start means Japanese product often shows new artwork and new cards weeks or months earlier. It also means the sets do not always line up neatly. International expansions are sometimes built by combining or rearranging Japanese releases, so card numbering, set symbols and even which cards are included can differ between editions. A card that is easy to find in one edition may be numbered differently, or grouped into a different set, in the other. If you are completing a set, this is a strong reason to pick one edition and stick with it, because mixing editions makes checklists and numbering confusing.",
+      },
+      {
+        type: "h2",
+        text: "Packs and boxes are not built the same way",
+      },
+      {
+        type: "ul",
+        items: [
+          "Pack sizes differ. The number of cards in a booster pack, and the number of packs in a booster box, are not the same across Japanese and international releases, and configurations change over time.",
+          "Contents differ. Promo cards, accessories and guaranteed cards vary by product and by edition, so a Japanese box and an English box with similar names are not automatically equivalent.",
+          "Odds differ. Because the pack and set structures differ, the chance of pulling a particular card is not directly comparable between editions.",
+          "Always compare the actual contents listed on the product page. The name of a product tells you less than its pack count, card count and included extras.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This is where many buyers go wrong. A lower price on a Japanese box may simply reflect fewer cards per pack or a different box configuration, not a better deal. Before comparing prices, compare what is inside each product. Only then does the price comparison mean anything.",
+      },
+      {
+        type: "h2",
+        text: "Prices follow different markets",
+      },
+      {
+        type: "p",
+        text: "Japanese and English cards are priced by different markets, so the same artwork can cost noticeably different amounts depending on the edition. For buyers in Europe, Japanese product is imported, and the delivered cost can include international shipping and import charges on top of the card or box price. Sometimes a Japanese single is the cheaper way to own a favourite artwork; sometimes the English version is better value once shipping is added. There is no universal rule, and prices move as sets age and supply changes. Compare the full delivered cost, in the same condition, before deciding that one edition is the bargain. As with any card purchase, treat the card as something to enjoy rather than a guaranteed investment, because prices can fall as well as rise.",
+      },
+      {
+        type: "h2",
+        text: "Which edition should you buy?",
+      },
+      {
+        type: "ul",
+        items: [
+          "If you play the game, buy cards in a language you can read easily, and check the rules of any event you plan to enter.",
+          "If you collect for artwork, either edition works. Many collectors mix editions in a binder and simply enjoy the art.",
+          "If you are completing a set, choose one edition and stay with it, so numbering and checklists stay consistent.",
+          "If you love opening sealed product, compare pack counts and box contents first, then compare prices.",
+          "If you might sell or trade later, remember that demand differs by market and by language, and no edition guarantees a future price.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Check the language before you order",
+      },
+      {
+        type: "p",
+        text: "Most disappointment with language editions comes from simple listing mistakes. Read the product title and description carefully and look for the language named explicitly. Check the set name and, for singles, the card number, because numbering differs between editions. For sealed product, confirm the product is factory sealed and that the pack and box contents match what you expect. If a listing does not state the language clearly, ask the seller before ordering rather than guessing from a photo. A two-minute check prevents the most common and most avoidable buying mistake in this hobby.",
+      },
+      {
+        type: "links",
+        items: [
+          { label: "How to Start Collecting Pokémon Cards in 2026", href: "/blog/how-to-start-collecting-pokemon-cards" },
+          { label: "Pokémon Card Rarities Explained: What the Symbols Mean", href: "/blog/pokemon-card-rarities-explained" },
+          { label: "Sealed vs Singles: Should You Buy Sealed Pokémon Cards or Single Cards?", href: "/blog/sealed-vs-singles-pokemon-cards" },
+          { label: "How to Spot Fake Pokémon Cards: A Buyer's Guide", href: "/blog/how-to-spot-fake-pokemon-cards" },
+        ],
+      },
+      {
+        type: "h2",
+        text: "The bottom line",
+      },
+      {
+        type: "p",
+        text: "Japanese and English Pokémon cards share artwork and a game, but they differ in language, card backs, release timing, set structure, pack contents and price. None of that makes one edition better than the other. Players usually want a language they can read, set collectors want one consistent edition, and artwork collectors can enjoy both. Compare contents before prices, check the language on every listing, and choose the edition that matches how you actually collect. Do that, and whichever edition you pick will feel like the right one when it arrives.",
+      },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
