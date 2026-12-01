@@ -11,7 +11,7 @@ export default function Footer() {
           <p className="font-display text-xl font-bold">Harborline<span className="text-signal"> Cards</span></p>
           <p className="mt-2 text-sm text-white/70">{store.tagline}</p>
           <p className="mt-4 text-sm">
-            <span className="text-white/60">Call or text: </span>
+            <span className="text-white/60">Contact: </span>
             <ContactNumber dark up />
           </p>
         </div>

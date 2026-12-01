@@ -21,9 +21,13 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   return {
     title: p.seoTitle,
     description: p.seoDescription,
-    alternates: { canonical: `/products/${p.slug}` },
+    alternates: {
+      canonical: `/products/${p.slug}`,
+      languages: { en: `/products/${p.slug}`, "x-default": `/products/${p.slug}` },
+    },
     openGraph: {
       type: "website",
+      locale: "en_IE",
       title: p.seoTitle,
       description: p.seoDescription,
       url: `/products/${p.slug}`,
@@ -56,9 +60,14 @@ export default async function ProductPage({ params }: { params: Params }) {
     offers: {
       "@type": "Offer",
       url: `${siteUrl()}/products/${p.slug}`,
-      priceCurrency: p.currency,
+      priceCurrency: "EUR",
       price: p.price.toFixed(2),
       availability: soldOut ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
+      shippingDetails: {
+        "@type": "OfferShippingDetails",
+        shippingRate: { "@type": "MonetaryAmount", value: "50.00", currency: "EUR" },
+        shippingDestination: { "@type": "DefinedRegion", addressCountry: "EU" },
+      },
     },
   };
 
@@ -103,7 +112,7 @@ export default async function ProductPage({ params }: { params: Params }) {
           <div className="mt-6 rounded-lg border border-ink/10 bg-white p-4 text-sm">
             <p className="font-semibold">Shipping & payment</p>
             <p className="mt-1 text-ink-soft">
-              This is an order request. After you submit, the seller emails payment instructions and confirms the shipping cost. Nothing is charged online. See <Link href="/shipping-returns" className="font-semibold text-harbor underline">shipping & returns</Link>.
+              Prices are in EUR. Europe shipping: €50 flat per order, delivery in about 3 days, import tax included. This is an order request; after you submit, the seller emails SEPA payment instructions. Nothing is charged online. See <Link href="/shipping-returns" className="font-semibold text-harbor underline">shipping & returns</Link>.
             </p>
           </div>
 
@@ -113,7 +122,7 @@ export default async function ProductPage({ params }: { params: Params }) {
               <div key={k} className="grid grid-cols-3 gap-3 px-4 py-2"><dt className="font-semibold text-ink-soft">{k}</dt><dd className="col-span-2">{v}</dd></div>
             ))}
           </dl>
-          <p className="mt-3 text-[11px] text-ink-faint">Prices are checked against public listings and may change before your order is confirmed. Availability is confirmed by the seller when your order request is reviewed.</p>
+          <p className="mt-3 text-[11px] text-ink-faint">Prices are in EUR and may change before your order is confirmed. Availability is confirmed by the seller when your order request is reviewed.</p>
         </div>
       </div>
 

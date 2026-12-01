@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useCart } from "@/components/CartProvider";
 import ProductImage from "@/components/ProductImage";
-import { formatPrice, nonzeroTotals } from "@/lib/format";
+import { EUROPE_SHIPPING_EUR } from "@/lib/config";
+import { formatPrice } from "@/lib/format";
 
 export default function CartPage() {
   const { lines, subtotals, ready, setQty, remove } = useCart();
@@ -19,6 +20,9 @@ export default function CartPage() {
       </div>
     );
   }
+
+  const subtotalEur = subtotals.EUR;
+  const totalEur = subtotalEur + EUROPE_SHIPPING_EUR;
 
   return (
     <div className="container-x py-8">
@@ -48,14 +52,11 @@ export default function CartPage() {
         <aside className="h-fit rounded-lg border border-ink/10 bg-white p-5" aria-label="Order summary">
           <h2 className="font-semibold">Order summary</h2>
           <dl className="mt-4 space-y-2 text-sm">
-            {nonzeroTotals(subtotals).map(({ currency, label }) => (
-              <div key={currency} className="flex justify-between"><dt>Subtotal ({currency})</dt><dd>{label}</dd></div>
-            ))}
-            <div className="flex justify-between text-ink-soft"><dt>Shipping</dt><dd>Confirmed by seller</dd></div>
-            {nonzeroTotals(subtotals).map(({ currency, label }) => (
-              <div key={currency} className="flex justify-between border-t border-ink/10 pt-2 text-base font-bold"><dt>Total ({currency})</dt><dd>{label}</dd></div>
-            ))}
+            <div className="flex justify-between"><dt>Subtotal (EUR)</dt><dd>{formatPrice(subtotalEur, "EUR")}</dd></div>
+            <div className="flex justify-between text-ink-soft"><dt>Europe shipping</dt><dd>{formatPrice(EUROPE_SHIPPING_EUR, "EUR")}</dd></div>
+            <div className="flex justify-between border-t border-ink/10 pt-2 text-base font-bold"><dt>Total (EUR)</dt><dd>{formatPrice(totalEur, "EUR")}</dd></div>
           </dl>
+          <p className="mt-2 text-xs text-ink-faint">Europe shipping is €50 flat per order, delivery in about 3 days, import tax included.</p>
           <Link href="/checkout" className="btn-primary mt-5 w-full">Proceed to checkout</Link>
           <Link href="/shop" className="btn-ghost mt-2 w-full">Continue shopping</Link>
           <p className="mt-3 text-xs text-ink-faint">Final prices and availability are re-checked on our server when you submit your order.</p>

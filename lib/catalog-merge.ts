@@ -2,7 +2,7 @@
 // onto the catalog that lives in code. Pure functions: safe to import anywhere.
 
 import type { CategorySlug, Product } from "./products";
-import { isEuropeanEdition, usdToEur } from "./eur-pricing";
+import { usdToEur } from "./eur-pricing";
 
 export type Extra = {
   slug: string;
@@ -15,7 +15,7 @@ export type Extra = {
   year?: number;
   boxType?: string;
   description?: string;
-  price?: number; // dollars
+  price?: number; // euros for edits saved after the EU transfer; older edits were USD and are converted once below
   stock?: number;
   featured?: boolean;
   image?: string; // full public URL
@@ -27,6 +27,15 @@ const KEYS: (keyof Extra)[] = ["slug", "isNew", "hidden", "name", "brand", "cate
 // Stable string used to tell whether live edits differ from what is published on the site.
 export const normalizeExtras = (xs: Extra[]) =>
   JSON.stringify([...xs].sort((a, b) => a.slug.localeCompare(b.slug)).map((x) => KEYS.map((k) => x[k] ?? null)));
+
+const LEGACY_USD_PRICE_CUTOFF = "2026-12-01T00:00:00Z";
+
+function eurPriceFromExtra(x: Extra): number | undefined {
+  if (typeof x.price !== "number") return undefined;
+  // Seller edits saved before the EU transfer used the old USD admin field.
+  // Convert those once; edits saved after the transfer are already EUR.
+  return x.updatedAt && x.updatedAt < LEGACY_USD_PRICE_CUTOFF ? usdToEur(x.price) : x.price;
+}
 
 function newProduct(x: Extra, n: number): Product {
   const stock = x.stock ?? 0;
@@ -45,8 +54,8 @@ function newProduct(x: Extra, n: number): Product {
     year,
     boxType,
     description: x.description || `${name} is a sealed ${boxType.toLowerCase() || "trading-card product"} from ${set || brand || "this release"} (${year}). It is listed for collectors who want factory-sealed product from this set; check the manufacturer's checklist for exact contents and odds before purchasing.`,
-    price: x.price ?? 0,
-    currency: "USD",
+    price: eurPriceFromExtra(x) ?? 0,
+    currency: "EUR",
     image: x.image ?? "",
     imageStatus: x.image ? "source-photo" : "placeholder",
     gallery: [],
@@ -55,10 +64,10 @@ function newProduct(x: Extra, n: number): Product {
     featured: !!x.featured,
     specifications: { Brand: brand, Set: set, Year: String(year), Format: boxType },
     seoTitle: name,
-    seoDescription: `Shop ${name}, a sealed ${boxType.toLowerCase() || "trading-card product"} from ${set || brand || "this release"} (${year}). Order request with seller-confirmed payment and shipping.`,
+    seoDescription: `Shop ${name} in Europe, a sealed ${boxType.toLowerCase() || "trading-card product"} from ${set || brand || "this release"} (${year}). Prices in EUR. Europe shipping €50 flat per order, about 3 days, import tax included.`,
     // Seller-added products carry their edit date when the catalog pull provides one;
-    // otherwise fall back to the catalog's known-as-of date (see CATALOG_LAST_EDITED in lib/products.ts).
-    updated: x.updatedAt ? x.updatedAt.slice(0, 10) : "2026-10-12",
+    // otherwise fall back to the EU catalog date (see CATALOG_LAST_EDITED in lib/products.ts).
+    updated: x.updatedAt ? x.updatedAt.slice(0, 10) : "2026-12-01",
     verification: { name: "verified", price: "verified", stock: "verified", image: x.image ? "verified" : "placeholder" },
     source: "Added by the seller",
   };
@@ -89,15 +98,11 @@ export function applyExtras(base: Product[], extras: Extra[], opts: { keepHidden
       p.name = x.name;
       p.seoTitle = `${x.name} | Harborline Cards`;
     }
-    // The admin price field is US dollars. On a euro product the stored
-    // dollars convert to euros, so a seller price edit flows through.
-    if (typeof x.price === "number") {
-      if (p.currency === "EUR") {
-        p.usdPrice = x.price;
-        p.price = usdToEur(x.price);
-      } else {
-        p.price = x.price;
-      }
+    const eurPrice = eurPriceFromExtra(x);
+    if (typeof eurPrice === "number") {
+      p.price = eurPrice;
+      p.currency = "EUR";
+      p.usdPrice = undefined;
     }
     if (typeof x.stock === "number") {
       p.stock = x.stock;
@@ -114,16 +119,5 @@ export function applyExtras(base: Product[], extras: Extra[], opts: { keepHidden
     if (x.updatedAt) p.updated = x.updatedAt.slice(0, 10);
   }
 
-  // European editions are priced in euros. The admin stores USD only, so the
-  // euro price is derived from the stored USD price (see lib/eur-pricing.ts).
-  // Runs last, so a seller price edit flows through to the euro price.
-  // Products already priced in euros (code catalog) are left alone.
-  for (const p of out) {
-    if (p.currency === "USD" && isEuropeanEdition(p.slug)) {
-      p.usdPrice = p.price;
-      p.price = usdToEur(p.price);
-      p.currency = "EUR";
-    }
-  }
   return out;
 }

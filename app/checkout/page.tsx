@@ -4,8 +4,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useCart } from "@/components/CartProvider";
-import { enabledPaymentMethods } from "@/lib/config";
-import { formatPrice, nonzeroTotals } from "@/lib/format";
+import { checkoutCountries, enabledPaymentMethods, EUROPE_SHIPPING_EUR } from "@/lib/config";
+import { formatPrice } from "@/lib/format";
 
 const KEY_STORE = "harborline_idem_v1";
 const fields = ["name", "email", "phone", "address", "city", "region", "postalCode", "country", "notes"] as const;
@@ -37,7 +37,7 @@ export default function CheckoutPage() {
     } catch { keyRef.current = newKey(); }
   }, []);
 
-  const set = (k: F) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
+  const set = (k: F) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -102,10 +102,13 @@ export default function CheckoutPage() {
     </div>
   );
 
+  const subtotalEur = subtotals.EUR;
+  const totalEur = subtotalEur + EUROPE_SHIPPING_EUR;
+
   return (
     <div className="container-x py-8">
       <h1 className="font-display text-3xl font-bold">Checkout</h1>
-      <p className="mt-1 text-sm text-ink-soft">No card details are collected. You are placing an order request; the seller will email payment instructions.</p>
+      <p className="mt-1 text-sm text-ink-soft">Prices are in EUR. No card details are collected. You are placing an order request; the seller will email payment instructions after reviewing it.</p>
 
       <form onSubmit={submit} noValidate className="mt-6 grid gap-8 lg:grid-cols-[1fr_360px]">
         <div className="space-y-6">
@@ -123,9 +126,16 @@ export default function CheckoutPage() {
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="sm:col-span-2">{renderField({k: "address", label: "Street address", autoComplete: "street-address", })}</div>
               {renderField({k: "city", label: "City", autoComplete: "address-level2", })}
-              {renderField({ k: "region", label: "State / region", autoComplete: "address-level1" })}
-              {renderField({k: "postalCode", label: "Postal code", autoComplete: "postal-code", required: false })}
-              {renderField({k: "country", label: "Country", autoComplete: "country-name", })}
+              {renderField({ k: "region", label: "Region / province (optional)", autoComplete: "address-level1", required: false })}
+              {renderField({k: "postalCode", label: "Postcode", autoComplete: "postal-code" })}
+              <div>
+                <label className="label" htmlFor="country">Country *</label>
+                <select id="country" name="country" autoComplete="country-name" value={form.country} onChange={set("country")} required aria-invalid={!!errors.country} aria-describedby={errors.country ? "country-err" : undefined} className="field">
+                  <option value="">Choose a country…</option>
+                  {checkoutCountries.map((c) => <option key={c} value={c}>{c}</option>)}
+                </select>
+                {errors.country && <p id="country-err" className="mt-1 text-xs text-red-700">{errors.country}</p>}
+              </div>
               <div className="sm:col-span-2">
                 <label className="label" htmlFor="notes">Order notes (optional)</label>
                 <textarea id="notes" rows={3} maxLength={1000} value={form.notes} onChange={set("notes")} className="field" />
@@ -162,10 +172,12 @@ export default function CheckoutPage() {
               </li>
             ))}
           </ul>
-          {nonzeroTotals(subtotals).map(({ currency, label }) => (
-            <div key={currency} className="mt-3 flex justify-between border-t border-ink/10 pt-3 font-bold"><span>Total ({currency})</span><span>{label}</span></div>
-          ))}
-          <p className="mt-1 text-xs text-ink-faint">Shipping cost confirmed by the seller. Totals are re-calculated on the server.</p>
+          <dl className="mt-3 space-y-2 border-t border-ink/10 pt-3 text-sm">
+            <div className="flex justify-between"><dt>Subtotal (EUR)</dt><dd>{formatPrice(subtotalEur, "EUR")}</dd></div>
+            <div className="flex justify-between text-ink-soft"><dt>Europe shipping</dt><dd>{formatPrice(EUROPE_SHIPPING_EUR, "EUR")}</dd></div>
+            <div className="flex justify-between border-t border-ink/10 pt-2 text-base font-bold"><dt>Total (EUR)</dt><dd>{formatPrice(totalEur, "EUR")}</dd></div>
+          </dl>
+          <p className="mt-1 text-xs text-ink-faint">Europe shipping is €50 flat per order, delivery in about 3 days, import tax included. Totals are re-calculated on the server.</p>
 
           {(formError || errors.items) && <p role="alert" className="mt-4 rounded bg-red-50 p-3 text-sm text-red-800">{formError || errors.items}</p>}
 

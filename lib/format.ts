@@ -1,19 +1,21 @@
+// EUR is Harborline's store currency. USD remains in the type only so legacy
+// pre-transfer orders can still be displayed accurately in admin/email code.
 export type Currency = "USD" | "EUR";
 
-export const toCents = (dollars: number) => Math.round(dollars * 100);
+export const toCents = (amount: number) => Math.round(amount * 100);
 
-export const formatCents = (cents: number, currency: Currency = "USD") =>
-  new Intl.NumberFormat("en-US", { style: "currency", currency }).format(cents / 100);
+export const formatCents = (cents: number, currency: Currency = "EUR") =>
+  new Intl.NumberFormat("en-IE", { style: "currency", currency }).format(cents / 100);
 
-export const formatPrice = (dollars: number, currency: Currency = "USD") => formatCents(toCents(dollars), currency);
+export const formatPrice = (amount: number, currency: Currency = "EUR") => formatCents(toCents(amount), currency);
 
 // Per-currency totals with the zero ones dropped, for display as separate
-// lines. Dollar and euro amounts are never added together.
+// lines. New orders have EUR only; USD can appear on legacy orders.
 export function nonzeroTotals(
   totals: { USD: number; EUR: number },
   inCents = false,
 ): { currency: Currency; label: string }[] {
-  return (["USD", "EUR"] as Currency[])
+  return (["EUR", "USD"] as Currency[])
     .filter((c) => totals[c] > 0)
     .map((c) => ({ currency: c, label: inCents ? formatCents(totals[c], c) : formatPrice(totals[c], c) }));
 }

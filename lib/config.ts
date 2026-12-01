@@ -1,16 +1,57 @@
-// Central, editable store configuration.
+// Central, editable store configuration. Harborline Cards is an EU store:
+// prices are in EUR and checkout is set up for European delivery.
 
 export const store = {
   name: "Harborline Cards",
-  tagline: "Sealed sports cards, Pokémon boxes and trading card game products",
+  tagline: "Sealed sports cards, Pokémon boxes and trading card game products for collectors in Europe",
   phone: "9173231461",
-  phoneDisplay: "(917) 323-1461",
-  phoneIntl: "+19173231461", // used for the Call / Text / WhatsApp links
-  announcement: "Sealed hobby boxes, blasters and booster packs · Questions? Call 9173231461",
-  currency: "USD",
+  phoneDisplay: "+1 917 323 1461",
+  phoneIntl: "+19173231461", // existing contact number, shown in international format
+  announcement: "Prices in EUR · Europe shipping €50 flat per order · Sealed hobby boxes, blasters and booster packs",
+  currency: "EUR",
   // Public contact email is intentionally blank. Fill in when the seller provides one.
   publicContactEmail: "",
 };
+
+// Bob's Europe shipping specification for the transferred store.
+export const EUROPE_SHIPPING_CENTS = 5000;
+export const EUROPE_SHIPPING_EUR = 50;
+export const EUROPE_SHIPPING_TEXT = "Europe shipping: €50 flat per order, delivery in about 3 days, import tax included";
+
+// Delivery countries offered at checkout: the EU plus the United Kingdom,
+// Switzerland and Norway.
+export const checkoutCountries = [
+  "Austria",
+  "Belgium",
+  "Bulgaria",
+  "Croatia",
+  "Cyprus",
+  "Czechia",
+  "Denmark",
+  "Estonia",
+  "Finland",
+  "France",
+  "Germany",
+  "Greece",
+  "Hungary",
+  "Ireland",
+  "Italy",
+  "Latvia",
+  "Lithuania",
+  "Luxembourg",
+  "Malta",
+  "Netherlands",
+  "Poland",
+  "Portugal",
+  "Romania",
+  "Slovakia",
+  "Slovenia",
+  "Spain",
+  "Sweden",
+  "United Kingdom",
+  "Switzerland",
+  "Norway",
+] as const;
 
 export type PaymentMethodId =
   | "bank_transfer" | "zelle" | "cashapp" | "paypal" | "venmo" | "chime" | "crypto"
@@ -24,15 +65,17 @@ export type PaymentMethod = {
 };
 
 export const paymentMethods: PaymentMethod[] = [
-  { id: "zelle", label: "Zelle", description: "The seller emails Zelle payment details after reviewing your order.", enabled: true },
-  { id: "cashapp", label: "Cash App", description: "The seller emails the Cash App $cashtag after reviewing your order.", enabled: true },
-  { id: "paypal", label: "PayPal", description: "The seller emails a PayPal invoice or payment link.", enabled: true },
-  { id: "venmo", label: "Venmo", description: "The seller emails Venmo payment details after reviewing your order.", enabled: true },
-  { id: "chime", label: "Chime", description: "The seller emails Chime payment details after reviewing your order.", enabled: true },
-  { id: "crypto", label: "Crypto (Bitcoin, USDT and more)", description: "The seller emails the wallet address and exact amount after reviewing your order.", enabled: true },
-  { id: "bank_transfer", label: "Bank transfer", description: "The seller emails bank details after reviewing your order.", enabled: true },
-  { id: "mobile_money", label: "Mobile money", description: "The seller emails mobile-money payment instructions.", enabled: false },
-  { id: "cash_on_delivery", label: "Cash on delivery", description: "Pay the courier on delivery, where the seller offers it.", enabled: false },
+  { id: "bank_transfer", label: "SEPA bank transfer", description: "The seller emails SEPA bank details (IBAN and account name) after reviewing your order.", enabled: true },
+  { id: "crypto", label: "Crypto (Bitcoin, USDT and more)", description: "The seller emails the wallet address and exact EUR amount after reviewing your order.", enabled: true },
+  // Legacy/non-EU methods stay disabled for the EU store. Their IDs remain so
+  // old orders can still be labelled in admin.
+  { id: "zelle", label: "Zelle", description: "Not offered for Europe orders.", enabled: false },
+  { id: "cashapp", label: "Cash App", description: "Not offered for Europe orders.", enabled: false },
+  { id: "paypal", label: "PayPal", description: "Not offered for Europe orders.", enabled: false },
+  { id: "venmo", label: "Venmo", description: "Not offered for Europe orders.", enabled: false },
+  { id: "chime", label: "Chime", description: "Not offered for Europe orders.", enabled: false },
+  { id: "mobile_money", label: "Mobile money", description: "Not offered for Europe orders.", enabled: false },
+  { id: "cash_on_delivery", label: "Cash on delivery", description: "Not offered for Europe orders.", enabled: false },
 ];
 
 export const enabledPaymentMethods = () => paymentMethods.filter((m) => m.enabled);

@@ -4,8 +4,7 @@
 import { randomBytes } from "crypto";
 import type { PaymentMethodId } from "./config";
 import type { Currency } from "./format";
-import { getProduct } from "./products";
-import { emptyTotals, type OrderCurrency, type TotalsByCurrency } from "./eur-pricing";
+import { emptyTotals, isEuropeanEdition, type OrderCurrency, type TotalsByCurrency } from "./eur-pricing";
 
 export type StoredItem = { slug: string; name: string; qty: number; unitCents: number; lineCents: number; productId: string; currency: Currency };
 export type StoredOrder = {
@@ -13,13 +12,14 @@ export type StoredOrder = {
   orderNumber: string;
   status: string;
   items: StoredItem[];
-  // Single-number totals, kept for the orders table (one total column).
-  // Exact for single-currency orders; for MIXED orders the USD equivalent
-  // (see the checkout route). The exact per-currency split is in `totals`.
+  // New EU orders are EUR: subtotalCents is the item subtotal, shippingCents
+  // is the €50 Europe shipping charge, and totalCents includes shipping.
+  // `totals` keeps the per-currency item subtotal for legacy compatibility.
   subtotalCents: number;
+  shippingCents: number;
   totalCents: number;
   currency: OrderCurrency;
-  totals: TotalsByCurrency; // exact per-currency totals, in cents
+  totals: TotalsByCurrency; // exact per-currency item subtotals, in cents
   paymentMethod: PaymentMethodId;
   customer: { name: string; email: string; phone: string; address: string; city: string; region: string; postalCode: string; country: string; notes: string };
   persisted: boolean;
@@ -56,14 +56,16 @@ const memoryByKey = new Map<string, string>();
 type NewOrder = Omit<StoredOrder, "id" | "orderNumber" | "status" | "persisted" | "duplicate">;
 
 function rowToOrder(row: any, items: any[]): StoredOrder {
-  // order_items has no currency column, so each line's currency is recovered
-  // from the catalog (a European edition stays priced in euros). The amounts
-  // themselves always come from the stored row, never from the catalog.
+  // order_items has no currency column. New orders are EUR. For legacy rows,
+  // keep the stored order currency; old MIXED orders priced European editions
+  // in EUR and everything else in USD.
   const orderCurrency = (row.currency ?? "USD") as OrderCurrency;
+  const itemCurrency = (slug: string): Currency =>
+    orderCurrency === "MIXED" ? (isEuropeanEdition(slug) ? "EUR" : "USD") : orderCurrency;
   const mapped: StoredItem[] = items.map((i) => ({
     slug: i.slug, name: i.name, qty: i.quantity, unitCents: i.unit_price_cents,
     lineCents: i.line_total_cents, productId: i.product_id,
-    currency: getProduct(i.slug)?.currency ?? (orderCurrency === "MIXED" ? "USD" : orderCurrency),
+    currency: itemCurrency(i.slug),
   }));
   const totals = mapped.reduce((acc, i) => {
     acc[i.currency] += i.lineCents;
@@ -74,6 +76,7 @@ function rowToOrder(row: any, items: any[]): StoredOrder {
     orderNumber: row.order_number,
     status: row.status,
     subtotalCents: row.subtotal_cents,
+    shippingCents: Math.max(0, (row.total_cents ?? 0) - (row.subtotal_cents ?? 0)),
     totalCents: row.total_cents,
     currency: orderCurrency,
     totals,

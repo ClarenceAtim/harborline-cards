@@ -2,8 +2,7 @@
 
 import { orderStatuses } from "./config";
 import type { Currency } from "./format";
-import { getProduct } from "./products";
-import type { OrderCurrency } from "./eur-pricing";
+import { isEuropeanEdition, type OrderCurrency } from "./eur-pricing";
 
 export type AdminItem = { name: string; quantity: number; unitCents: number; lineCents: number; currency: Currency };
 export type AdminOrder = {
@@ -11,6 +10,8 @@ export type AdminOrder = {
   orderNumber: string;
   status: string;
   createdAt: string;
+  subtotalCents: number;
+  shippingCents: number;
   totalCents: number;
   currency: OrderCurrency;
   paymentMethod: string;
@@ -54,11 +55,15 @@ export async function listOrders(status?: string): Promise<{ orders: AdminOrder[
 
     const orders: AdminOrder[] = rows.map((row) => {
       const currency = (row.currency ?? "USD") as OrderCurrency;
+      const itemCurrency = (slug: string): Currency =>
+        currency === "MIXED" ? (isEuropeanEdition(slug) ? "EUR" : "USD") : currency;
       return {
         id: row.id,
         orderNumber: row.order_number,
         status: row.status,
         createdAt: row.created_at,
+        subtotalCents: row.subtotal_cents ?? row.total_cents ?? 0,
+        shippingCents: Math.max(0, (row.total_cents ?? 0) - (row.subtotal_cents ?? row.total_cents ?? 0)),
         totalCents: row.total_cents,
         currency,
         paymentMethod: row.payment_method,
@@ -75,14 +80,14 @@ export async function listOrders(status?: string): Promise<{ orders: AdminOrder[
           country: row.country,
           notes: row.notes ?? "",
         },
-        // order_items has no currency column; each line's currency is recovered
-        // from the catalog (a European edition stays priced in euros).
+        // order_items has no currency column. New orders are EUR; legacy
+        // MIXED orders used EUR for European editions and USD otherwise.
         items: (row.order_items ?? []).map((i: any) => ({
           name: i.name,
           quantity: i.quantity,
           unitCents: i.unit_price_cents,
           lineCents: i.line_total_cents,
-          currency: getProduct(i.slug)?.currency ?? (currency === "MIXED" ? "USD" : currency),
+          currency: itemCurrency(i.slug),
         })),
       };
     });
