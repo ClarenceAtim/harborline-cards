@@ -7,6 +7,7 @@ import { siteUrl } from "@/lib/config";
 import ProductImage from "@/components/ProductImage";
 import AddToCart from "@/components/AddToCart";
 import ProductCard from "@/components/ProductCard";
+import { formatGuides } from "@/lib/category-guides";
 
 type Params = Promise<{ slug: string }>;
 
@@ -71,9 +72,19 @@ export default async function ProductPage({ params }: { params: Params }) {
     },
   };
 
+  const formatGuide = formatGuides[p.boxType];
+  const breadcrumbLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: siteUrl() }, { "@type": "ListItem", position: 2, name: "Shop", item: `${siteUrl()}/shop` }, { "@type": "ListItem", position: 3, name: categoryLabel(p.category), item: `${siteUrl()}${categoryHref(p.category)}` }, { "@type": "ListItem", position: 4, name: p.name, item: `${siteUrl()}/products/${p.slug}` }] };
+  const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
+    { "@type": "Question", name: `Is ${p.name} factory sealed?`, acceptedAnswer: { "@type": "Answer", text: "Yes. Harborline Cards lists sealed products only. Availability is confirmed by the seller when your order request is reviewed." } },
+    { "@type": "Question", name: "How much is shipping within Europe?", acceptedAnswer: { "@type": "Answer", text: "Europe shipping is €50 flat per order, delivery in about 3 days, with import tax included." } },
+    { "@type": "Question", name: "How do I pay?", acceptedAnswer: { "@type": "Answer", text: "Submit an order request and the seller emails SEPA bank transfer instructions after reviewing it. Nothing is charged online." } },
+  ] };
+
   return (
     <div className="container-x py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd).replace(/</g, "\\u003c") }} />
       <nav aria-label="Breadcrumb" className="text-xs text-ink-faint">
         <Link href="/" className="hover:underline">Home</Link> /{" "}
         <Link href="/shop" className="hover:underline">Shop</Link> /{" "}
@@ -122,6 +133,16 @@ export default async function ProductPage({ params }: { params: Params }) {
               <div key={k} className="grid grid-cols-3 gap-3 px-4 py-2"><dt className="font-semibold text-ink-soft">{k}</dt><dd className="col-span-2">{v}</dd></div>
             ))}
           </dl>
+          {formatGuide ? (
+            <>
+              <h2 className="mt-8 font-display text-xl font-bold">About this format</h2>
+              <p className="mt-2 text-sm leading-relaxed text-ink-soft">{formatGuide}</p>
+            </>
+          ) : null}
+          <h2 className="mt-8 font-display text-xl font-bold">Buying in Europe</h2>
+          <p className="mt-2 text-sm leading-relaxed text-ink-soft">
+            Browse more <Link href={categoryHref(p.category)} className="font-semibold text-harbor underline">{categoryLabel(p.category)} sealed products</Link>, read our <Link href="/blog" className="font-semibold text-harbor underline">collecting guides</Link>, or check <Link href="/payment-methods" className="font-semibold text-harbor underline">payment methods</Link> before ordering.
+          </p>
           <p className="mt-3 text-[11px] text-ink-faint">Prices are in EUR and may change before your order is confirmed. Availability is confirmed by the seller when your order request is reviewed.</p>
         </div>
       </div>
