@@ -1,4 +1,4 @@
-import { enabledPaymentMethods, PaymentMethodId } from "./config";
+import { checkoutCountries, enabledPaymentMethods, PaymentMethodId } from "./config";
 
 export type CheckoutPayload = {
   customer: {
@@ -35,8 +35,10 @@ export function validateCheckout(body: unknown): { ok: true; data: CheckoutPaylo
   if (!/^[+()\d][\d\s().-]{5,}$/.test(customer.phone)) errors.phone = "Enter a valid phone number.";
   if (customer.address.length < 5) errors.address = "Enter your shipping address.";
   if (customer.city.length < 2) errors.city = "Enter your city.";
-  if (customer.region.length < 2) errors.region = "Enter your state or region.";
-  if (customer.country.length < 2) errors.country = "Enter your country.";
+  // Region/province is optional in most European addresses. Postcode and a
+  // supported European delivery country are required.
+  if (customer.postalCode.length < 3) errors.postalCode = "Enter your postcode.";
+  if (!(checkoutCountries as readonly string[]).includes(customer.country)) errors.country = "Choose a delivery country in Europe.";
 
   const pm = enabledPaymentMethods().find((m) => m.id === b.paymentMethod);
   if (!pm) errors.paymentMethod = "Choose an available payment method.";

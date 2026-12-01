@@ -244,12 +244,12 @@ export const posts: Post[] = [
       { type: "h2", text: "3. Pick one set and start there" },
       {
         type: "p",
-        text: "It is tempting to buy a little of everything. Resist it. Pick one current set — from the Mega Evolution era, or a Scarlet & Violet set such as Destined Rivals or 151 — and focus your first purchases there. Collecting one set at a time keeps your binder organized, your budget intact and your trade pile coherent. You can always branch out later. Sealed product from earlier sets does not expire, so there is no rush to buy it all at once. Local game stores across the US and Canada often run prerelease events for new sets, which is a fun, low-pressure way to open packs and meet other collectors.",
+        text: "It is tempting to buy a little of everything. Resist it. Pick one current set — from the Mega Evolution era, or a Scarlet & Violet set such as Destined Rivals or 151 — and focus your first purchases there. Collecting one set at a time keeps your binder organized, your budget intact and your trade pile coherent. You can always branch out later. Sealed product from earlier sets does not expire, so there is no rush to buy it all at once. Local game stores across Europe often run prerelease events for new sets, which is a fun, low-pressure way to open packs and meet other collectors.",
       },
       { type: "h2", text: "4. Set a budget before you buy" },
       {
         type: "p",
-        text: "Sealed Pokémon products range from a few dollars for a single sleeved pack to much larger amounts for boxes and cases, and it is easy to overspend in the excitement of a new hobby. Decide what the hobby is worth to you each month and treat that number as a hard cap.",
+        text: "Sealed Pokémon products range from a few euros for a single sleeved pack to much larger amounts for boxes and cases, and it is easy to overspend in the excitement of a new hobby. Decide what the hobby is worth to you each month and treat that number as a hard cap.",
       },
       {
         type: "ul",
@@ -645,7 +645,7 @@ export const posts: Post[] = [
       { type: "h2", text: "The condition grades, from best to worst" },
       {
         type: "p",
-        text: "Most sellers in the United States and Canada use the same five grades. They are not set by any official body, so two sellers can disagree on a borderline card, but the definitions below are the ones collectors generally agree on.",
+        text: "Most sellers in Europe use the same five grades. They are not set by any official body, so two sellers can disagree on a borderline card, but the definitions below are the ones collectors generally agree on.",
       },
       {
         type: "ul",
@@ -1044,7 +1044,7 @@ export const posts: Post[] = [
           "Contents: pack counts, promo cards and accessories differ between products and sets. Read the full product description instead of judging by the box art alone.",
           "Sealed condition: for sealed gifts, look for original factory wrap and undamaged packaging. Dented boxes and torn wrap lower the appeal of the gift and can signal tampered product.",
           "Age guidance: packaging carries a recommended age. For young children, simpler products with fewer small accessories are the better fit.",
-          "Delivery timing: holiday shipping takes longer across the United States and Canada, so order early and keep the tracking until the gift is in hand.",
+          "Delivery timing: holiday shipping takes longer across Europe, so order early and keep the tracking until the gift is in hand.",
           "Returns: check the store's return policy before you buy, in case the collector already owns the same product.",
         ],
       },
@@ -1091,7 +1091,7 @@ export const posts: Post[] = [
     body: [
       {
         type: "p",
-        text: "Pokémon cards can look like an expensive hobby. Online, the cards that get the most attention are often rare, graded, or from older sets, and their prices can make it seem as if collecting requires hundreds or thousands of dollars. It does not. Most collectors in the United States and Canada build collections they genuinely enjoy on a modest, steady budget. The key is deciding what you want before you spend, and buying in a way that matches that goal instead of chasing whatever is being talked about that week.",
+        text: "Pokémon cards can look like an expensive hobby. Online, the cards that get the most attention are often rare, graded, or from older sets, and their prices can make it seem as if collecting requires hundreds or thousands of euros. It does not. Most collectors in Europe build collections they genuinely enjoy on a modest, steady budget. The key is deciding what you want before you spend, and buying in a way that matches that goal instead of chasing whatever is being talked about that week.",
       },
       { type: "h2", text: "Start with a goal, not a shopping cart" },
       {
@@ -1171,7 +1171,7 @@ export const posts: Post[] = [
     body: [
       {
         type: "p",
-        text: "A Pokémon card collection is much more fun when you can actually find the card you are looking for. When cards live in loose stacks, mixed boxes, and half-filled binders, it is hard to know what you own, what you still need, and which cards deserve extra protection. Organizing a collection does not require expensive supplies or a perfect system. It requires one clear sorting method, the right storage for each type of card, and a simple record of what you have. The same basic habits keep a collection tidy for collectors in the United States and Canada, whether it fills one binder or several boxes.",
+        text: "A Pokémon card collection is much more fun when you can actually find the card you are looking for. When cards live in loose stacks, mixed boxes, and half-filled binders, it is hard to know what you own, what you still need, and which cards deserve extra protection. Organizing a collection does not require expensive supplies or a perfect system. It requires one clear sorting method, the right storage for each type of card, and a simple record of what you have. The same basic habits keep a collection tidy for collectors in Europe, whether it fills one binder or several boxes.",
       },
       { type: "h2", text: "Decide how you will sort before you start" },
       {

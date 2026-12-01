@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   keywords: siteKeywords,
   applicationName: store.name,
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
-  openGraph: { type: "website", siteName: store.name, title: siteTitle, description: siteDescription, locale: "en_US" },
+  openGraph: { type: "website", siteName: store.name, title: siteTitle, description: siteDescription, locale: "en_IE" },
   twitter: { card: "summary_large_image", title: siteTitle, description: siteDescription },
   verification: {
     google: [
@@ -32,7 +32,10 @@ const structuredData = {
       name: store.name,
       url: siteUrl(),
       description: siteDescription,
-      telephone: store.phone,
+      telephone: store.phoneIntl,
+      currenciesAccepted: "EUR",
+      paymentAccepted: "SEPA bank transfer",
+      areaServed: "Europe",
       ...(store.publicContactEmail ? { email: store.publicContactEmail } : {}),
     },
     {

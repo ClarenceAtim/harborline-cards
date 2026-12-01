@@ -8,8 +8,8 @@ type Line = { slug: string; qty: number };
 type CartCtx = {
   lines: { product: Product; qty: number }[];
   count: number;
-  // Per-currency subtotals, display only. The server recomputes totals.
-  // Dollars and euros are never added together.
+  // EUR subtotals for display only. The server recomputes totals and adds
+  // the €50 Europe shipping charge. The USD field stays zero for compatibility.
   subtotals: TotalsByCurrency;
   ready: boolean;
   add: (slug: string, qty?: number) => void;

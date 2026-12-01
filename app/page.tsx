@@ -6,7 +6,7 @@ import { siteTitle, siteDescription } from "@/lib/seo";
 export const metadata = {
   title: { absolute: siteTitle },
   description: siteDescription,
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", languages: { en: "/", "x-default": "/" } },
 };
 
 export default function Home() {
@@ -20,9 +20,9 @@ export default function Home() {
       <section className="bg-gradient-to-br from-harbor-dark via-harbor to-ink text-white">
         <div className="container-x grid gap-8 py-14 md:grid-cols-2 md:py-20">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-signal">Sealed · Sports · TCG</p>
-            <h1 className="mt-3 font-display text-4xl font-bold leading-tight sm:text-5xl">Sealed sports cards, Pokémon boxes &amp; trading card games</h1>
-            <p className="mt-4 max-w-md text-white/80">Shop hobby boxes, blaster boxes, booster boxes, elite trainer boxes and collection boxes across baseball, basketball, football, soccer, hockey, Pokémon, Magic: The Gathering, One Piece, Yu-Gi-Oh! and Dragon Ball.</p>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-signal">Europe · EUR · Sealed TCG</p>
+            <h1 className="mt-3 font-display text-4xl font-bold leading-tight sm:text-5xl">Sealed sports cards, Pokémon boxes &amp; trading card games in Europe</h1>
+            <p className="mt-4 max-w-md text-white/80">Shop hobby boxes, blaster boxes, booster boxes, elite trainer boxes and collection boxes in EUR across baseball, basketball, football, soccer, hockey, Pokémon, Magic: The Gathering, One Piece, Yu-Gi-Oh! and Dragon Ball. Europe shipping is €50 flat per order.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/shop" className="btn-accent">Shop all products</Link>
               <Link href={categoryHref("pokemon")} className="btn border border-white/40 text-white hover:bg-white/10">Pokémon</Link>
@@ -76,10 +76,10 @@ export default function Home() {
       <ProductRow id="sealed" title="Popular sealed products" href="/shop?sort=price-desc" items={popularSealed} />
 
       <section className="container-x py-10" aria-labelledby="about-h">
-        <h2 id="about-h" className="font-display text-2xl font-bold sm:text-3xl">Buy sealed hobby boxes, blasters and booster boxes online</h2>
+        <h2 id="about-h" className="font-display text-2xl font-bold sm:text-3xl">Buy sealed hobby boxes, blasters and booster boxes online in Europe</h2>
         <div className="mt-4 max-w-3xl space-y-3 text-sm leading-relaxed text-ink-soft">
           <p>
-            Harborline Cards is an online store for collectors who want sealed product. Shop baseball, basketball, football, soccer and hockey
+            Harborline Cards is a Europe-focused online store for collectors who want sealed product. Prices are in EUR, with Europe shipping at €50 flat per order. Shop baseball, basketball, football, soccer and hockey
             hobby boxes, blaster boxes and cases from Topps, Bowman, Panini, Leaf and Upper Deck, plus Pokémon booster boxes, elite trainer boxes,
             tins and collection boxes, Magic: The Gathering bundles and Commander decks, and One Piece, Yu-Gi-Oh! and Dragon Ball Super booster boxes.
           </p>
@@ -92,7 +92,7 @@ export default function Home() {
             <Link className="text-harbor underline" href={categoryHref("basketball")}>basketball cards</Link> and{" "}
             <Link className="text-harbor underline" href="/shop?category=soccer">soccer cards</Link>.
           </p>
-          <p>Questions about an order? Call <a className="font-semibold text-harbor underline" href={"tel:9173231461"}>9173231461</a>.</p>
+          <p>Questions about an order? <Link className="font-semibold text-harbor underline" href="/contact">Contact Harborline Cards</Link> and quote your order number.</p>
         </div>
       </section>
     </>

@@ -4,7 +4,8 @@ import { getProduct } from "@/lib/products";
 import { toCents } from "@/lib/format";
 import { createOrder, ConfigError, setEmailStatus, type StoredOrder } from "@/lib/orders";
 import { sendSellerEmail, sendCustomerEmail } from "@/lib/email";
-import { EUR_USD_RATE, emptyTotals, orderCurrencyOf } from "@/lib/eur-pricing";
+import { EUROPE_SHIPPING_CENTS } from "@/lib/config";
+import { emptyTotals, orderCurrencyOf } from "@/lib/eur-pricing";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -53,23 +54,20 @@ export async function POST(req: Request) {
   }
   if (problems.length) return NextResponse.json({ ok: false, error: problems.join(" ") }, { status: 409 });
 
-  // Per-currency totals (dollars and euros are never added together).
+  // EU store totals are EUR. `totals` is the item subtotal by currency for
+  // compatibility; the stored total includes the €50 Europe shipping charge.
   const totals = lines.reduce((acc, l) => {
     acc[l.currency] += l.lineCents;
     return acc;
   }, emptyTotals());
   const currency = orderCurrencyOf(totals);
-  // The orders table keeps a single total column. For a single-currency order
-  // it holds that currency's total; for a mixed order it holds the USD
-  // equivalent (euros converted at the pricing rate). The exact split is in
-  // `totals`, the order emails and the confirmation page.
-  const subtotalCents = currency === "MIXED"
-    ? totals.USD + Math.round(totals.EUR * EUR_USD_RATE)
-    : totals.USD + totals.EUR;
+  const subtotalCents = totals.EUR;
+  const shippingCents = EUROPE_SHIPPING_CENTS;
+  const totalCents = subtotalCents + shippingCents;
 
   let order: StoredOrder;
   try {
-    order = await createOrder({ customer, items: lines, subtotalCents, totalCents: subtotalCents, currency, totals, paymentMethod }, idempotencyKey);
+    order = await createOrder({ customer, items: lines, subtotalCents, shippingCents, totalCents, currency, totals, paymentMethod }, idempotencyKey);
   } catch (e) {
     if (e instanceof ConfigError) {
       return NextResponse.json({ ok: false, error: "Ordering is temporarily unavailable. Please try again later." }, { status: 503 });
@@ -104,6 +102,8 @@ export async function POST(req: Request) {
       orderNumber: order.orderNumber,
       status: order.status,
       items: order.items.map((i) => ({ slug: i.slug, name: i.name, qty: i.qty, unitCents: i.unitCents, lineCents: i.lineCents, currency: i.currency })),
+      subtotalCents: order.subtotalCents,
+      shippingCents: order.shippingCents,
       totalCents: order.totalCents,
       currency: order.currency,
       totals: order.totals,

@@ -6,30 +6,30 @@ import { siteUrl } from "@/lib/config";
 // Last-edited dates of the static pages, from git history (git log -1 --format=%cs -- <page file>).
 // Update the date here when you change the page.
 const staticLastmod: Record<string, string> = {
-  "": "2026-10-12",
-  "/shop": "2026-10-12",
+  "": "2026-12-01",
+  "/shop": "2026-12-01",
   "/blog": "2026-10-15",
-  "/about": "2026-10-12",
-  "/contact": "2026-10-12",
-  "/faq": "2026-10-12",
-  "/shipping-returns": "2026-10-12",
-  "/refund-policy": "2026-10-12",
-  "/payment-methods": "2026-10-12",
+  "/about": "2026-12-01",
+  "/contact": "2026-12-01",
+  "/faq": "2026-12-01",
+  "/shipping-returns": "2026-12-01",
+  "/refund-policy": "2026-12-01",
+  "/payment-methods": "2026-12-01",
   "/track-order": "2026-10-12",
   "/privacy": "2026-10-12",
-  "/terms": "2026-10-12",
+  "/terms": "2026-12-01",
 };
 
 // A category page changes when its products change, so its lastmod is the newest
 // product edit inside that category.
 const categoryLastmod = (slug: CategorySlug) => {
   const dates = byCategory(slug).map((p) => p.updated).sort();
-  return new Date(dates[dates.length - 1] ?? "2026-10-12");
+  return new Date(dates[dates.length - 1] ?? "2026-12-01");
 };
 
 // Product pages render their description/meta from lib/products.ts and lib/catalog-merge.ts.
 // Bump this when that product-page template changes so the sitemap lastmod matches the live page.
-const PRODUCT_TEMPLATE_LASTMOD = "2026-11-25";
+const PRODUCT_TEMPLATE_LASTMOD = "2026-12-01";
 const productLastmod = (updated: string) => new Date(updated > PRODUCT_TEMPLATE_LASTMOD ? updated : PRODUCT_TEMPLATE_LASTMOD);
 
 export default function sitemap(): MetadataRoute.Sitemap {

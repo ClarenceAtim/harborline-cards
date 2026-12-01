@@ -12,11 +12,15 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   // Any filter other than category (search, price, sort, page...) is kept out of search results.
   const filtered = Object.keys(sp).some((k) => k !== "category" && sp[k]);
   const base: Metadata = seo
-    ? { title: seo.title, description: seo.description, alternates: { canonical: categoryHref(cat) } }
+    ? {
+        title: seo.title,
+        description: seo.description,
+        alternates: { canonical: categoryHref(cat), languages: { en: categoryHref(cat), "x-default": categoryHref(cat) } },
+      }
     : {
-        title: "Shop Sealed Sports Cards & Trading Card Game Boxes",
-        description: "Browse hobby boxes, blasters, Pokémon booster boxes, elite trainer boxes, tins and Magic: The Gathering, One Piece, Yu-Gi-Oh! and Dragon Ball products.",
-        alternates: { canonical: "/shop" },
+        title: "Shop Sealed Sports Cards & Trading Card Game Boxes in Europe",
+        description: "Browse hobby boxes, blasters, Pokémon booster boxes, elite trainer boxes, tins and Magic: The Gathering, One Piece, Yu-Gi-Oh! and Dragon Ball products in Europe. Prices in EUR. Europe shipping €50 flat per order.",
+        alternates: { canonical: "/shop", languages: { en: "/shop", "x-default": "/shop" } },
       };
   return filtered ? { ...base, robots: { index: false, follow: true } } : base;
 }
@@ -63,7 +67,7 @@ export default async function ShopPage({ searchParams }: { searchParams: SP }) {
           <Select id="set" label="Set" value={sp.set} options={f.sets.map((s) => [s, s])} />
           <Select id="boxType" label="Box type" value={sp.boxType} options={f.boxTypes.map((b) => [b, b])} />
           <div>
-            <span className="label">Price range (USD)</span>
+            <span className="label">Price range (EUR)</span>
             <div className="flex gap-2">
               <input name="min" inputMode="decimal" defaultValue={sp.min ?? ""} placeholder="Min" aria-label="Minimum price" className="field" />
               <input name="max" inputMode="decimal" defaultValue={sp.max ?? ""} placeholder="Max" aria-label="Maximum price" className="field" />

@@ -5,8 +5,8 @@ import { store } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Contact Harborline Cards",
-  description: "Call or text Harborline Cards about sealed sports cards, Pokémon boxes and trading card game orders.",
-  alternates: { canonical: "/contact" },
+  description: "Contact Harborline Cards Europe about sealed sports cards, Pokémon boxes, EUR orders and trading card game products.",
+  alternates: { canonical: "/contact", languages: { en: "/contact", "x-default": "/contact" } },
 };
 
 export default function Contact() {
@@ -14,10 +14,10 @@ export default function Contact() {
   const wa = intl.replace(/\D/g, "");
   return (
     <InfoPage title="Contact us">
-      <p>We’re here to help with your trading card shopping experience. Whether you have a question about a product, need help with an order, or want more information about our store, our customer support team is available to assist you.</p>
+      <p>We’re here to help customers in Europe with products, EUR orders, SEPA payment instructions and delivery questions.</p>
 
       <h2>Customer support</h2>
-      <p className="text-base">Phone / text: <ContactNumber /></p>
+      <p className="text-base">International phone / WhatsApp: <ContactNumber /></p>
       <div className="flex flex-wrap gap-3 !mt-3">
         <a href={`tel:${intl}`} className="btn-primary">📞 Call</a>
         <a href={`sms:${intl}`} className="btn-primary">💬 Text message</a>

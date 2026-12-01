@@ -3,12 +3,14 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { paymentMethods } from "@/lib/config";
-import { formatCents, nonzeroTotals, type Currency } from "@/lib/format";
+import { formatCents, type Currency } from "@/lib/format";
 import type { OrderCurrency, TotalsByCurrency } from "@/lib/eur-pricing";
 
 type Summary = {
   orderNumber: string;
   items: { slug: string; name: string; qty: number; unitCents: number; lineCents: number; currency?: Currency }[];
+  subtotalCents?: number;
+  shippingCents?: number;
   totalCents: number;
   currency?: OrderCurrency;
   totals?: TotalsByCurrency;
@@ -42,8 +44,9 @@ export default function ConfirmationPage() {
   }
 
   const pm = paymentMethods.find((m) => m.id === order.paymentMethod)?.label ?? order.paymentMethod;
-  // Older saved summaries (pre-euro) carry no currency; they were all USD.
-  const totals = order.totals ?? { USD: order.totalCents, EUR: 0 };
+  const currency: Currency = order.currency === "USD" ? "USD" : "EUR";
+  const subtotalCents = order.subtotalCents ?? order.totals?.[currency] ?? order.totalCents;
+  const shippingCents = order.shippingCents ?? Math.max(0, order.totalCents - subtotalCents);
 
   return (
     <div className="container-x max-w-3xl py-10">
@@ -62,21 +65,23 @@ export default function ConfirmationPage() {
         <ul className="divide-y divide-ink/10 text-sm">
           {order.items.map((i) => (
             <li key={i.slug} className="flex justify-between gap-3 py-2">
-              <span>{i.name} <span className="text-ink-faint">× {i.qty} @ {formatCents(i.unitCents, i.currency ?? "USD")}</span></span>
-              <span className="font-semibold">{formatCents(i.lineCents, i.currency ?? "USD")}</span>
+              <span>{i.name} <span className="text-ink-faint">× {i.qty} @ {formatCents(i.unitCents, i.currency ?? currency)}</span></span>
+              <span className="font-semibold">{formatCents(i.lineCents, i.currency ?? currency)}</span>
             </li>
           ))}
         </ul>
-        {nonzeroTotals(totals, true).map(({ currency, label }) => (
-          <p key={currency} className="mt-3 flex justify-between border-t border-ink/10 pt-3 font-bold"><span>Total ({currency}, excl. shipping)</span><span>{label}</span></p>
-        ))}
+        <dl className="mt-3 space-y-2 border-t border-ink/10 pt-3 text-sm">
+          <div className="flex justify-between"><dt>Subtotal ({currency})</dt><dd>{formatCents(subtotalCents, currency)}</dd></div>
+          <div className="flex justify-between text-ink-soft"><dt>Europe shipping</dt><dd>{formatCents(shippingCents, currency)}</dd></div>
+          <div className="flex justify-between border-t border-ink/10 pt-2 text-base font-bold"><dt>Total ({currency})</dt><dd>{formatCents(order.totalCents, currency)}</dd></div>
+        </dl>
         <p className="mt-2 text-sm text-ink-soft">Payment method: <strong>{pm}</strong></p>
       </section>
 
       <section className="mt-6 rounded-lg border border-ink/10 bg-white p-5 text-sm">
         <h2 className="font-semibold">What happens next</h2>
         <ol className="mt-2 list-decimal space-y-1 pl-5 text-ink-soft">
-          <li>The seller reviews your order and emails you payment instructions for {pm.toLowerCase()}, plus the shipping cost.</li>
+          <li>The seller reviews your order and emails you payment instructions for {pm.toLowerCase()}. Europe shipping is already included in the total above.</li>
           <li>You pay using those instructions. No payment has been taken yet.</li>
           <li>The seller verifies your payment manually, then processes and ships your order.</li>
         </ol>

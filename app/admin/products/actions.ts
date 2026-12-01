@@ -27,7 +27,7 @@ export async function saveProduct(formData: FormData) {
   const hidden = formData.get("hidden") === "on";
 
   if (name.length < 3) return fail("The name must be at least 3 characters.");
-  if (!Number.isFinite(priceNum) || priceNum <= 0 || priceNum > 1_000_000) return fail("Enter a valid price in dollars, like 49.95.");
+  if (!Number.isFinite(priceNum) || priceNum <= 0 || priceNum > 1_000_000) return fail("Enter a valid price in euros, like 49.95.");
   if (!Number.isInteger(stockNum) || stockNum < 0 || stockNum > 99_999) return fail("Stock must be a whole number, 0 or more.");
   const priceCents = Math.round(priceNum * 100);
 

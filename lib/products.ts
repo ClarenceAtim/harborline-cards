@@ -1,8 +1,11 @@
 // CENTRAL PRODUCT CATALOG. Edit prices, stock, names and images here.
 //
 // DATA PROVENANCE
-//  - name / price / brand / set / box type: taken from public listings on midwestcards.com,
-//    retrieved 2026-10-09 (price field is "verified" as of that date; prices change).
+//  - name / brand / set / box type and the original USD source prices: taken from public
+//    listings on midwestcards.com, retrieved 2026-10-09. Harborline is now an EU store:
+//    build() publishes EUR prices, using EU_VERIFIED_PRICES or an EUR row source where
+//    available and otherwise converting the USD source price at 1.0785 (marked in the
+//    product source as converted, not EU-verified).
 //  - year / set: the year for most Pokémon and Panini rows was inferred from the product name
 //    or general knowledge, NOT read from the listing. Treat as unverified and correct as needed.
 //    The "Pitch Black Build & Battle Box" name was shortened/extended from the listing label
@@ -19,7 +22,7 @@
 //    `updated` date so search engines see the real edit date.
 
 import { slugify, type Currency } from "./format";
-import { eurToUsd } from "./eur-pricing";
+import { EU_VERIFIED_PRICES, usdToEur } from "./eur-pricing";
 import generatedImages from "./images.generated.json";
 import extraItems from "./catalog-extras.generated.json";
 import { applyExtras, type Extra } from "./catalog-merge";
@@ -67,9 +70,9 @@ export type Product = {
   year: number;
   boxType: string;
   description: string;
-  price: number; // in the product's currency, e.g. 33.95
+  price: number; // EUR store price, e.g. 33.95
   currency: Currency;
-  usdPrice?: number; // USD source price, for euro products (the admin edits in USD)
+  usdPrice?: number; // original USD source price for converted rows; admin edits EUR
   image: string; // "" => placeholder shown
   imageStatus: "source-photo" | "placeholder";
   gallery: string[];
@@ -87,10 +90,9 @@ export type Product = {
 const SOURCE = "midwestcards.com public listing, retrieved 2026-10-09";
 const DEFAULT_STOCK = 10; // PLACEHOLDER
 
-// Date the catalog rows were last edited: every row last changed in the 2026-10-12 catalog
-// commit, per git history (later commits touched only the build logic, not the rows).
-// A row's own `updated` field overrides this when the row is edited.
-export const CATALOG_LAST_EDITED = "2026-10-12";
+// Date the catalog was last edited for the EU transfer. A row's own `updated`
+// field can still override this when that row is edited later.
+export const CATALOG_LAST_EDITED = "2026-12-01";
 
 type Row = {
   name: string; price: number; brand: string; category: CategorySlug;
@@ -98,7 +100,7 @@ type Row = {
   description?: string; specs?: Record<string, string>; stockVerified?: boolean;
   updated?: string; // YYYY-MM-DD, last edited; update it when you change this row
   source?: string; // overrides SOURCE for products priced from other retailers
-  currency?: Currency; // EUR for European editions (price is then in euros)
+  currency?: Currency; // EUR only for rows whose price is already in euros; other row prices are USD source prices
 };
 
 function build(r: Row, i: number): Product {
@@ -108,6 +110,10 @@ function build(r: Row, i: number): Product {
   const description =
     r.description ??
     `${r.name} is a sealed ${r.boxType.toLowerCase()} from the ${r.brand} ${r.set} release (${r.year}). It is listed for collectors who want factory-sealed product from this set; check the manufacturer's checklist for exact contents and odds before purchasing.`;
+  const verified = EU_VERIFIED_PRICES[slug];
+  const eurRow = r.currency === "EUR";
+  const price = verified?.eur ?? (eurRow ? r.price : usdToEur(r.price));
+  const source = verified?.source ?? (eurRow ? (r.source ?? SOURCE) : `${SOURCE}; EUR price converted at 1.0785 (converted, not EU-verified)`);
   return {
     id: `p${String(i + 1).padStart(3, "0")}`,
     slug,
@@ -118,10 +124,9 @@ function build(r: Row, i: number): Product {
     year: r.year,
     boxType: r.boxType,
     description,
-    price: r.price,
-    currency: r.currency ?? "USD",
-    // Euro rows keep their USD equivalent so the admin price field (USD-only) round-trips.
-    usdPrice: r.currency === "EUR" ? eurToUsd(r.price) : undefined,
+    price,
+    currency: "EUR",
+    usdPrice: eurRow ? undefined : r.price,
     image: img,
     imageStatus: img ? "source-photo" : "placeholder",
     gallery: [],
@@ -130,10 +135,10 @@ function build(r: Row, i: number): Product {
     featured: !!r.featured,
     specifications: { Brand: r.brand, Set: r.set, Year: String(r.year), Format: r.boxType, ...(r.specs ?? {}) },
     seoTitle: r.name,
-    seoDescription: `Shop ${r.name}, a sealed ${r.boxType.toLowerCase()} from the ${r.brand} ${r.set} release (${r.year}). Order request with seller-confirmed payment and shipping.`,
-    updated: r.updated ?? CATALOG_LAST_EDITED,
+    seoDescription: `Shop ${r.name} in Europe, a sealed ${r.boxType.toLowerCase()} from the ${r.brand} ${r.set} release (${r.year}). Prices in EUR. Europe shipping €50 flat per order, about 3 days, import tax included.`,
+    updated: verified ? "2026-12-01" : r.updated ?? CATALOG_LAST_EDITED,
     verification: { name: "verified", price: "verified", stock: r.stockVerified ? "verified" : "placeholder", image: img ? "verified" : "placeholder" },
-    source: r.source ?? SOURCE,
+    source,
   };
 }
 
@@ -214,8 +219,8 @@ const rows: Row[] = [
   { name: "Pokémon Scarlet & Violet Prismatic Evolutions Poster Collection 6 Box Case", price: 299.95, brand: "Pokémon", category: "pokemon", set: "Prismatic Evolutions", year: 2025, boxType: "Collection Case" },
   { name: "Pokémon Mega Evolution Pitch Black Build & Battle Box", price: 74.95, brand: "Pokémon", category: "pokemon", set: "Pitch Black", year: 2026, boxType: "Build & Battle Box" },
   // ---------- European editions (added 2026-11-21) ----------
-  // Priced in euros, from European retailers. The admin stores USD only, so
-  // these rows carry their euro price directly (see lib/eur-pricing.ts).
+  // Priced in euros, from European retailers. These rows carry their euro
+  // price directly (see lib/eur-pricing.ts).
   {
     name: "Pokémon Mega-Entwicklung Display 36 Booster (German Edition)", price: 189.95, brand: "Pokémon", category: "pokemon",
     set: "Mega-Entwicklung", year: 2025, boxType: "Booster Display", currency: "EUR",
@@ -247,7 +252,7 @@ const rows: Row[] = [
   { name: "2025/26 Topps Chrome Bundesliga Soccer Hobby Box", price: 339.95, brand: "Topps", category: "soccer", set: "Chrome Bundesliga", year: 2025, boxType: "Hobby Box", stock: 1, stockVerified: true },
   { name: "2025/26 Topps UEFA Club Competitions Chrome Soccer Hobby Box", price: 369.95, brand: "Topps", category: "soccer", set: "UEFA Club Competitions Chrome", year: 2025, boxType: "Hobby Box", stock: 0, stockVerified: true },
   // ---------- Yu-Gi-Oh! ----------
-  // Price conflict on the source: the product page shows $89.95 but another page quoted $99.95. Re-check.
+  // Price conflict on the USD source: the product page shows 89.95 but another page quoted 99.95. Re-check before treating the converted EUR price as verified.
   { name: "Yu-Gi-Oh CCG: Chaos Origins Booster Box", price: 89.95, brand: "Yu-Gi-Oh", category: "yu-gi-oh", set: "Chaos Origins", year: 2026, boxType: "Booster Box" },
   // ---------- One Piece ----------
   { name: "One Piece TCG: The World's Strongest Warriors Booster Box", price: 425.95, brand: "One Piece", category: "one-piece", set: "OP-17 The World's Strongest Warriors", year: 2026, boxType: "Booster Box", stock: 0, stockVerified: true },

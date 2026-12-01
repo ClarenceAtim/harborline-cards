@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Admin", robots: { index: false, follow: false } };
 
 const PAYMENT_LABELS: Record<string, string> = {
-  bank_transfer: "Bank transfer",
+  bank_transfer: "SEPA bank transfer",
   zelle: "Zelle",
   cashapp: "Cash App",
   paypal: "PayPal",
@@ -44,7 +44,7 @@ const STATUS_STYLES: Record<string, string> = {
 const label = (s: string) => STATUS_LABELS[s] ?? s;
 
 const when = (iso: string) =>
-  new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeStyle: "short", timeZone: "Africa/Lagos" }).format(new Date(iso));
+  new Intl.DateTimeFormat("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: "Europe/Berlin" }).format(new Date(iso));
 
 function LoginForm({ error }: { error?: string }) {
   return (
@@ -67,20 +67,21 @@ function LoginForm({ error }: { error?: string }) {
 function OrderCard({ o }: { o: AdminOrder }) {
   const c = o.customer;
   const phone = c.phone.replace(/[^\d+]/g, "");
+  const displayCurrency = o.currency === "MIXED" ? "USD" : o.currency;
   return (
     <li className="rounded-lg border border-ink/10 bg-white p-4 shadow-sm">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="font-mono text-sm font-bold">{o.orderNumber}</p>
-          <p className="text-xs text-ink-soft">{when(o.createdAt)} (Lagos time)</p>
+          <p className="text-xs text-ink-soft">{when(o.createdAt)} (Berlin time)</p>
         </div>
         <div className="flex items-center gap-3">
           <span className={`rounded-full px-3 py-1 text-xs font-semibold ${STATUS_STYLES[o.status] ?? "bg-ink/10"}`}>{label(o.status)}</span>
-          <span className="text-lg font-bold">{formatCents(o.totalCents, o.currency === "MIXED" ? "USD" : o.currency)}{o.currency === "MIXED" ? " *" : ""}</span>
+          <span className="text-lg font-bold">{formatCents(o.totalCents, displayCurrency)}{o.currency === "MIXED" ? " *" : ""}</span>
         </div>
       </div>
       {o.currency === "MIXED" && (
-        <p className="mt-1 text-xs text-ink-soft">* Mixed $ + € order — total shown as the USD equivalent. See the order email for the exact split.</p>
+        <p className="mt-1 text-xs text-ink-soft">* Legacy mixed-currency order from before the EU transfer. New orders are EUR.</p>
       )}
 
       <div className="mt-4 grid gap-4 text-sm sm:grid-cols-2">
@@ -92,7 +93,8 @@ function OrderCard({ o }: { o: AdminOrder }) {
           </p>
           <p className="mt-2 text-ink-soft">
             {c.address}<br />
-            {c.city}, {c.region} {c.postalCode}<br />
+            {c.postalCode} {c.city}<br />
+            {c.region ? <>{c.region}<br /></> : null}
             {c.country}
           </p>
           {c.notes && <p className="mt-2 rounded bg-paper px-2 py-1 text-ink-soft"><span className="font-semibold">Note:</span> {c.notes}</p>}
@@ -106,6 +108,11 @@ function OrderCard({ o }: { o: AdminOrder }) {
               </li>
             ))}
           </ul>
+          <dl className="mt-3 space-y-1 border-t border-ink/10 pt-2">
+            <div className="flex justify-between"><dt>Subtotal</dt><dd>{formatCents(o.subtotalCents, displayCurrency)}</dd></div>
+            <div className="flex justify-between text-ink-soft"><dt>Europe shipping</dt><dd>{formatCents(o.shippingCents, displayCurrency)}</dd></div>
+            <div className="flex justify-between font-bold"><dt>Total</dt><dd>{formatCents(o.totalCents, displayCurrency)}</dd></div>
+          </dl>
           <p className="mt-3 text-ink-soft">
             Payment: <span className="font-semibold text-ink">{PAYMENT_LABELS[o.paymentMethod] ?? o.paymentMethod}</span> (not verified until you mark it paid)
           </p>
