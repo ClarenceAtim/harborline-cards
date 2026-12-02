@@ -1349,6 +1349,128 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "buying-pokemon-cards-in-europe",
+    title: "Buying Pokémon Cards in Europe: How to Compare the Full Delivered Cost",
+    description:
+      "The cheapest Pokémon box price is not always the cheapest order in Europe. Compare shipping, import tax, currency and language before you buy.",
+    date: "2026-12-02",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      {
+        type: "p",
+        text: "Shopping for Pokémon cards in Europe looks simple until you compare two listings for what seems to be the same box. One seller shows a lower price, another shows a higher one, and the cheaper offer is not always the cheaper order. Shipping charges, import tax, currency conversion and even the language printed on the cards can change what you really pay and what actually arrives. This guide shows how to compare the full delivered cost, so the bargain you choose is a real one.",
+      },
+      {
+        type: "h2",
+        text: "Start with the total, not the sticker price",
+      },
+      {
+        type: "p",
+        text: "The only fair comparison is the total cost of getting the exact product you want delivered to your door. That total can include the product price, shipping for the whole order, any import charges that are not included in the price, and currency conversion if the price is shown in a currency other than the one you pay with. Two sellers can price the same sealed box very differently once those parts are added. Before you decide, write the totals side by side for the same product, in the same language and the same condition. If one part of a total is unknown, treat that as a question to ask, not as a saving.",
+      },
+      {
+        type: "ul",
+        items: [
+          "The product price for the exact item, language and condition you want.",
+          "Shipping for the whole order, based on the seller's actual shipping terms.",
+          "Import tax or similar charges: included in the price, or payable by you later?",
+          "Currency conversion, if the listing price is not in the currency you pay with.",
+          "Any other charge the seller shows before you confirm the order.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Shipping can change the winner",
+      },
+      {
+        type: "p",
+        text: "Shipping terms vary more than many buyers expect. Some sellers charge a flat amount per order, while others charge by weight, by parcel or by item. A flat per-order charge can make a combined order better value, because one shipping charge covers everything in the parcel. A per-item charge can quietly erase a small saving on the product price. Delivery estimates also differ, and an estimate is not a guarantee, so check the expected delivery time and whether the seller delivers to your country. Sealed boxes can be dented in transit, so check how orders are packed and whether tracking is provided.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Is shipping flat per order, or charged per item or by weight?",
+          "Does the seller deliver to your country, and is that stated clearly?",
+          "What delivery time is estimated, and is tracking included?",
+          "How are sealed boxes packed to protect corners and wrap in transit?",
+          "Does combining items into one order change the shipping total?",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Check whether import tax is included",
+      },
+      {
+        type: "p",
+        text: "European buyers order both from sellers inside Europe and from sellers further away, and the tax treatment of an order depends on where the seller is, where the parcel is going and how the seller handles those charges. Some sellers state clearly that import tax is included in the price you pay. Others show a price that does not include charges you may be asked to pay when the parcel arrives. Neither approach is automatically better, but you need to know which one you are looking at before you compare totals. Look for a clear statement on the seller's shipping page or at checkout. If the listing and the shipping page do not say, ask the seller before ordering rather than assuming the lower price includes everything.",
+      },
+      {
+        type: "h2",
+        text: "Compare like with like: language, set and condition",
+      },
+      {
+        type: "p",
+        text: "Europe is a multilingual market for trading cards. Listings can offer English cards alongside other European language editions, and Japanese product is widely imported as well. The same artwork in two languages is not the same product for most collectors, and prices differ between editions. A lower price may simply mean a different language, a different set printing or, for single cards, a lower condition grade. Compare the set name, the card number for singles, the language named in the listing and the condition description before you compare prices. If a listing does not name the language clearly, ask. Guessing from a photo is how buyers end up with a box they did not mean to order.",
+      },
+      {
+        type: "h2",
+        text: "For sealed product, confirm what is inside",
+      },
+      {
+        type: "p",
+        text: "Sealed Pokémon products with similar names can contain quite different things. A booster box, an Elite Trainer Box and a booster bundle differ in pack count and extras, and contents change from set to set. Before comparing prices, confirm the number of packs, any accessories or promo cards, and that the product is factory sealed. Look at the photos as well: the outer wrap should look clean and intact, and corners should not look crushed. A price comparison only means something when both listings describe the same contents.",
+      },
+      {
+        type: "h2",
+        text: "Payment, confirmation and records",
+      },
+      {
+        type: "p",
+        text: "A trustworthy seller makes the ordering process clear: published prices, a stated shipping policy, a returns policy and a way to contact them about an order. An unusually low price from a seller with none of those things is a warning sign, however tempting it looks. Use the payment process the seller publishes, and keep your order confirmation and order number until your parcel has arrived and you have checked it. If a seller pressures you to skip the normal process or decide instantly, walk away and compare elsewhere.",
+      },
+      {
+        type: "h2",
+        text: "Returns and damaged parcels",
+      },
+      {
+        type: "p",
+        text: "Check the returns policy before you order, not after a problem appears. Policies differ between sellers, and sealed product can be treated differently once it has been opened, so read what applies to your order. If a parcel arrives damaged, photograph the outer packaging and the product before you open anything further, and contact the seller promptly with your order number and the photographs. Clear photos taken straight away make it much easier for a seller to help.",
+      },
+      {
+        type: "links",
+        items: [
+          { label: "Buying Sealed Trading Cards Online: A Simple Checklist", href: "/blog/buying-sealed-cards-online-checklist" },
+          { label: "Japanese vs English Pokémon Cards: What Buyers Should Know", href: "/blog/japanese-vs-english-pokemon-cards" },
+          { label: "Sealed vs Singles: Should You Buy Sealed Pokémon Cards or Single Cards?", href: "/blog/sealed-vs-singles-pokemon-cards" },
+          { label: "How to Spot Fake Pokémon Cards: A Buyer's Guide", href: "/blog/how-to-spot-fake-pokemon-cards" },
+        ],
+      },
+      {
+        type: "h2",
+        text: "A simple Europe buying checklist",
+      },
+      {
+        type: "ul",
+        items: [
+          "Compare the full delivered total, not only the product price.",
+          "Confirm shipping terms, delivery countries and estimated delivery time.",
+          "Check whether import tax is included or payable by you later.",
+          "Match the language, set, contents and condition across listings.",
+          "Read the returns policy and keep your order confirmation.",
+          "Ask the seller about anything unclear before you pay.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The bottom line",
+      },
+      {
+        type: "p",
+        text: "Buying Pokémon cards in Europe rewards buyers who compare totals rather than headlines. Add shipping, check the import tax position, convert currencies honestly and make sure every listing describes the same language, contents and condition. Do that, and the cheapest order is the one that is cheapest when the parcel reaches your door, with the cards you actually wanted inside it. A few minutes of checking before you order protects both your budget and your collection.",
+      },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
