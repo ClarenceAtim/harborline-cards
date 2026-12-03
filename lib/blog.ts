@@ -1471,6 +1471,125 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "pokemon-card-pull-rates-explained",
+    title: "Pokémon Card Pull Rates Explained: How Pack Odds Really Work",
+    description:
+      "Pull rates describe how often cards appear in packs, but averages are not promises. Here is how Pokémon pack odds work and how to open smarter.",
+    date: "2026-12-03",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      {
+        type: "p",
+        text: "Spend any time around Pokémon card collectors and you will hear the phrase pull rate. Someone opens a box, pulls a card they wanted, and calls it lucky. Someone else opens the same product, pulls nothing they were chasing, and calls the pull rates terrible. Both people mean the same thing: how often particular cards or card types tend to appear when packs are opened. Understanding what pull rates can and cannot tell you helps you open sealed product with your eyes open.",
+      },
+      {
+        type: "h2",
+        text: "What is a pull rate?",
+      },
+      {
+        type: "p",
+        text: "A pull rate is an average. It describes how often a card, or a category of cards, appears across a large number of opened packs. Collectors often express it as one in so many packs, meaning that across many packs, that card or category shows up about once for every so many packs opened. The key words are across many packs. A pull rate is a description of the whole run of packs, not a promise about the next pack in your hand. It also describes categories more reliably than individual cards, because a category such as a rarity level contains many different cards.",
+      },
+      {
+        type: "h2",
+        text: "Averages are not promises",
+      },
+      {
+        type: "p",
+        text: "The most common misunderstanding is treating an average as a schedule. If a category of card appears on average once in a certain number of packs, the pack after a run of misses is not due to contain it. Each pack is its own draw. A single pack, and even a single box, is a small sample, and small samples swing widely. One collector can open a handful of packs and pull something special, while another opens far more and does not. Neither result proves the average wrong. Averages describe large numbers, and most of us open small ones.",
+      },
+      {
+        type: "h2",
+        text: "Rarity slots: why some cards show up more often",
+      },
+      {
+        type: "p",
+        text: "Booster packs are not filled at random from the whole set. They are built with rarity in mind, so cards from the most common categories appear frequently, while cards from rarer categories appear much less often. The exact structure of a pack varies by set, by era and by edition, which is one reason pull-rate talk from one release does not transfer neatly to another. What stays true across releases is the shape of the thing: the rarer the category, the less often you should expect to see it, and the more packs you open, the more chances you give yourself.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Common cards appear in most packs, so completing the common part of a set is usually the easy part.",
+          "Rarer categories appear in a minority of packs, so they take more packs to find.",
+          "A specific card is always harder to pull than any card from its category, because the category is shared by many cards.",
+          "Bigger sets spread those chances across more different cards, which makes any one card harder to pull.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Why a specific card is harder to pull than a rare",
+      },
+      {
+        type: "p",
+        text: "Pulling the exact card you want is really two draws, not one. First, the pack has to contain a card from the right rarity category. Second, that card has to be the particular one you are chasing, out of every card in that category in the set. Pull rates for a category describe the first draw. Your chance of one named card is always smaller, sometimes much smaller. That is why two collectors can both pull cards from a rare category and have completely different days: one finds the artwork they wanted, the other finds a card they will trade.",
+      },
+      {
+        type: "h2",
+        text: "Pull rates, pack counts and sealed boxes",
+      },
+      {
+        type: "p",
+        text: "Because each pack is a separate chance, pack count matters. A product with more packs gives you more draws than a product with fewer, which is the honest reason larger sealed products appeal to collectors working through a set. It is not a guarantee of anything in particular, and products differ in more than pack count. Booster boxes, Elite Trainer Boxes, bundles and tins combine packs with different extras, and contents change from set to set. Before comparing two products, compare what is actually inside each one: the set, the number of packs and any included extras. A price comparison only means something when the contents match.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Confirm the set name and the number of packs in the product description.",
+          "Check whether the product includes extras such as sleeves, promos or a storage box.",
+          "Remember that more packs means more chances, not a promised card.",
+          "Compare the full delivered cost, not only the product price.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The honest math: opening packs vs buying the card",
+      },
+      {
+        type: "p",
+        text: "Collectors sometimes compare the price of a pack with the average value of what is inside it. That average moves constantly, because card prices rise and fall as sets age and demand changes, so no pack carries a fixed value waiting inside it. Opening packs is best treated as paying for the experience, for set building and for the chance of a surprise. If your goal is one specific card for a binder or a deck, buying that single card directly is usually the straighter route, because it removes the draw entirely. Neither choice is wrong. They are different purchases, and pull rates are what separate them.",
+      },
+      {
+        type: "h2",
+        text: "Watch out for loose packs and guaranteed claims",
+      },
+      {
+        type: "p",
+        text: "An ordinary booster pack does not promise you a particular card, so treat any claim of a guaranteed chase card with caution and read exactly what is being promised, if anything. Loose packs from unknown sources deserve extra care as well, because you cannot see how they were stored or handled before they reached you. Factory-sealed product from a seller with clear photos, accurate descriptions and a published shipping and returns policy removes much of that uncertainty. When sealed product arrives, check that the wrap looks clean and intact before you open it.",
+      },
+      {
+        type: "links",
+        items: [
+          { label: "Pokémon Card Rarities Explained: What the Symbols Mean", href: "/blog/pokemon-card-rarities-explained" },
+          { label: "Sealed vs Singles: Should You Buy Sealed Pokémon Cards or Single Cards?", href: "/blog/sealed-vs-singles-pokemon-cards" },
+          { label: "Sealed Pokémon TCG Products Explained: Booster Boxes vs Elite Trainer Boxes", href: "/blog/pokemon-booster-box-vs-elite-trainer-box" },
+          { label: "How to Collect Pokémon Cards on a Budget: A Practical Guide", href: "/blog/pokemon-cards-on-a-budget" },
+        ],
+      },
+      {
+        type: "h2",
+        text: "A simple way to use pull-rate talk",
+      },
+      {
+        type: "ul",
+        items: [
+          "Treat every pull rate as an average across many packs, never as a promise about yours.",
+          "Decide your goal first: opening for fun, building a set, or hunting one card.",
+          "Compare products by set, pack count and contents before comparing prices.",
+          "Set a budget before you open, and stop when you reach it rather than chasing a miss.",
+          "Sleeve the cards you want to keep as soon as they come out of the pack.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The bottom line",
+      },
+      {
+        type: "p",
+        text: "Pull rates are useful once you read them for what they are: averages that describe thousands of packs, not the one in your hand. Rarer categories appear less often, a specific card is always harder to pull than its category, and more packs simply means more chances. Keep those three ideas in mind and sealed product becomes easier to judge. Open packs because opening them is fun and because you are building something, buy singles when one card is the goal, and let the averages take care of themselves.",
+      },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
