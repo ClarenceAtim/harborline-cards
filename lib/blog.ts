@@ -1590,6 +1590,132 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "what-is-a-card-break",
+    title: "What Is a Card Break? How Pokémon Card Breaks Work",
+    description:
+      "A card break splits one sealed box between several collectors. Here is how group breaks work, what the formats mean and what to check first.",
+    date: "2026-12-04",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      {
+        type: "p",
+        text: "If you watch collectors open cards online, you will sooner or later hear about a card break. A host opens a sealed box, people in the chat cheer or groan as each pack is revealed, and the cards are sorted into piles with different names on them. Underneath, it is a simple arrangement: several collectors share the cost of sealed product, and the cards are divided between them by rules agreed before the first pack is opened. Understanding those rules is the whole game.",
+      },
+      {
+        type: "h2",
+        text: "What is a card break?",
+      },
+      {
+        type: "p",
+        text: "In a card break, also called a group break, a host buys or provides sealed product and sells slots in it. Each slot is linked to a defined slice of whatever gets opened. When the break runs, the host opens the packs, usually on a livestream or a recording, and every card that falls into your slice is set aside for you. Afterwards the host packs and ships your cards to you. You are not buying the whole box, and you are not buying a specific card. You are buying a defined share of an opening, with the same uncertainty that opening packs always carries.",
+      },
+      {
+        type: "h2",
+        text: "Common break formats you may see",
+      },
+      {
+        type: "ul",
+        items: [
+          "By the pack: each slot receives the cards from an agreed number of packs, so your result depends on what is inside those packs.",
+          "Random slot: slots are assigned by a draw before the opening, and the draw should be shown so everyone can see it was fair.",
+          "Pick your spot: you choose an available slot from a list before the break fills, which suits collectors who want a particular slice.",
+          "Type or character slots: in Pokémon breaks, slices can be defined by card type or by a featured character, so your cards depend on which types or characters appear.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Format names vary from host to host, and two breaks with similar names can divide cards differently. The name matters less than the written rules for that break. Before you pay, you should be able to answer three questions from the listing alone: what exactly does my slot cover, how are cards that could fit two slots handled, and what happens to the common cards that nobody is chasing? If the listing does not answer those questions, ask before you buy, not after the packs are open.",
+      },
+      {
+        type: "h2",
+        text: "How a break usually runs",
+      },
+      {
+        type: "ul",
+        items: [
+          "The host lists the sealed product, the number of slots, the format and the price per slot.",
+          "Collectors buy slots until the break is full, or until the host decides to run it.",
+          "Any random assignment is done openly, ideally on camera, before packs are opened.",
+          "The host opens the product and sorts the cards into each slot as they appear.",
+          "Your cards are packed, protected and shipped, and you keep your order confirmation until they arrive.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A well-run break is transparent at every step. The sealed product is shown before opening, the randomization is visible, the sorting happens on camera, and the host states clearly when cards will ship and how they will be packed. Because you are not in the room, the stream and written rules are your only evidence of what your slot produced, so a host who hides any step is asking for trust without proof.",
+      },
+      {
+        type: "h2",
+        text: "What you are really paying for",
+      },
+      {
+        type: "p",
+        text: "A slot price is a share of the sealed product, plus whatever the host includes for their time, packing materials and shipping. Sometimes shipping is included, and sometimes it is added later, which is why the slot price alone never tells you the full cost. Compare like with like: the delivered total for your slot against the delivered price of buying sealed product yourself. And keep expectations honest. A break changes who shares the box; it does not change the odds inside the packs. Rarer cards still appear less often, and no slot can promise you a particular card.",
+      },
+      {
+        type: "h2",
+        text: "Breaks vs buying your own sealed box",
+      },
+      {
+        type: "ul",
+        items: [
+          "Choose a break if you want a smaller entry cost, enjoy watching openings with other collectors, and are happy with whatever your slice produces.",
+          "Buy your own sealed box if you want every card, want to open at your own pace, and are building toward a set.",
+          "Buy single cards if one specific card is the goal, because that removes the draw entirely.",
+          "Skip both if you would be unhappy receiving only common cards, since that is a normal outcome for some slots in any break.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Risks and red flags to watch for",
+      },
+      {
+        type: "p",
+        text: "Most problems with breaks come from unclear rules rather than bad luck. Be careful with listings that do not state the format, hosts who will not show the randomization, openings that happen off camera, or vague promises about when cards will ship. Check what happens to bulk commons, because some hosts ship everything from your slot and others ship only the cards above a stated level. Treat any claim of a guaranteed chase card with real caution, and read exactly what is being promised. Pressure to decide instantly or pay outside the normal process is a reason to walk away.",
+      },
+      {
+        type: "h2",
+        text: "Shipping, currency and the full delivered cost",
+      },
+      {
+        type: "p",
+        text: "Cards from a break still have to travel to you, so confirm before you buy that the host ships to your country, what shipping costs, and how the cards are protected in the post. Single cards should travel sleeved and supported, not loose in an envelope. If the host is in another country, the currency, delivery time and any charges on arrival can differ from a local purchase, so compare the full delivered total rather than the slot price alone. Keep your confirmation and tracking until your cards arrive and you have checked them.",
+      },
+      {
+        type: "links",
+        items: [
+          { label: "Pokémon Card Pull Rates Explained: How Pack Odds Really Work", href: "/blog/pokemon-card-pull-rates-explained" },
+          { label: "Sealed vs Singles: Should You Buy Sealed Pokémon Cards or Single Cards?", href: "/blog/sealed-vs-singles-pokemon-cards" },
+          { label: "Buying Sealed Trading Cards Online: A Simple Checklist", href: "/blog/buying-sealed-cards-online-checklist" },
+          { label: "Sealed Pokémon TCG Products Explained: Booster Boxes vs Elite Trainer Boxes", href: "/blog/pokemon-booster-box-vs-elite-trainer-box" },
+        ],
+      },
+      {
+        type: "h2",
+        text: "A simple checklist before you join a break",
+      },
+      {
+        type: "ul",
+        items: [
+          "Read the format and the rules for your exact slot before paying.",
+          "Confirm the sealed product, the slot count and how random assignments are shown.",
+          "Check what happens to common cards and to cards that could fit two slots.",
+          "Add shipping and any cross-border charges to get the full delivered cost.",
+          "Set a budget you are comfortable losing to an ordinary result, and stop at it.",
+          "Keep your confirmation until your cards arrive and you have checked them.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The bottom line",
+      },
+      {
+        type: "p",
+        text: "A card break is a shared opening: several collectors split sealed product by rules set in advance, and each person keeps the cards their slot produces. Done transparently, it can be an enjoyable, lower-cost way to take part in a bigger opening. Done vaguely, it is an argument waiting to happen. Judge a break by its written rules, its visible randomization and its full delivered cost, and remember that sharing a box never changes the odds inside it. If you want every card and full control, buy your own sealed product. If you want one card, buy the single. Join a break because the shared opening itself is fun.",
+      },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
