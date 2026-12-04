@@ -1600,7 +1600,7 @@ export const posts: Post[] = [
     body: [
       {
         type: "p",
-        text: "If you watch collectors open cards online, you will sooner or later hear about a card break. A host opens a sealed box, people in the chat cheer or groan as each pack is revealed, and the cards are sorted into piles with different names on them. It looks like a livestream, but underneath it is a simple arrangement: several collectors share the cost of sealed product, and the cards are divided between them by rules agreed before the first pack is opened. Understanding those rules is the whole game.",
+        text: "If you watch collectors open cards online, you will sooner or later hear about a card break. A host opens a sealed box, people in the chat cheer or groan as each pack is revealed, and the cards are sorted into piles with different names on them. Underneath, it is a simple arrangement: several collectors share the cost of sealed product, and the cards are divided between them by rules agreed before the first pack is opened. Understanding those rules is the whole game.",
       },
       {
         type: "h2",
@@ -1643,7 +1643,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "A well-run break is transparent at every step. The sealed product is shown before opening, the randomization is visible, the sorting happens on camera, and the host states clearly when cards will ship and how they will be packed. That transparency is not decoration. Because you are not in the room, the stream and the written rules are your only evidence of what your slot produced, so a host who hides any step is asking you to trust them without proof.",
+        text: "A well-run break is transparent at every step. The sealed product is shown before opening, the randomization is visible, the sorting happens on camera, and the host states clearly when cards will ship and how they will be packed. Because you are not in the room, the stream and written rules are your only evidence of what your slot produced, so a host who hides any step is asking for trust without proof.",
       },
       {
         type: "h2",
@@ -1672,7 +1672,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Most problems with breaks come from unclear rules rather than bad luck. Be careful with listings that do not state the format, hosts who will not show the randomization, openings that happen off camera, or vague promises about when cards will ship. Check what happens to bulk commons, because some hosts ship everything from your slot and others ship only the cards above a stated level. Treat any claim of a guaranteed chase card with real caution, and read exactly what is being promised. A seller who pressures you to decide instantly, or to pay outside their normal process, is giving you a reason to walk away.",
+        text: "Most problems with breaks come from unclear rules rather than bad luck. Be careful with listings that do not state the format, hosts who will not show the randomization, openings that happen off camera, or vague promises about when cards will ship. Check what happens to bulk commons, because some hosts ship everything from your slot and others ship only the cards above a stated level. Treat any claim of a guaranteed chase card with real caution, and read exactly what is being promised. Pressure to decide instantly or pay outside the normal process is a reason to walk away.",
       },
       {
         type: "h2",
@@ -1680,7 +1680,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "Cards from a break still have to travel to you, so confirm before you buy that the host ships to your country, what shipping costs, and how the cards are protected in the post. Single cards should travel sleeved and supported, not loose in an envelope. If the host is in another country, the currency, delivery time and any charges on arrival can differ from a local purchase, so compare the full delivered total rather than the slot price alone. Keep your confirmation and any tracking details until your cards have arrived and you have checked them against the opening.",
+        text: "Cards from a break still have to travel to you, so confirm before you buy that the host ships to your country, what shipping costs, and how the cards are protected in the post. Single cards should travel sleeved and supported, not loose in an envelope. If the host is in another country, the currency, delivery time and any charges on arrival can differ from a local purchase, so compare the full delivered total rather than the slot price alone. Keep your confirmation and tracking until your cards arrive and you have checked them.",
       },
       {
         type: "links",
