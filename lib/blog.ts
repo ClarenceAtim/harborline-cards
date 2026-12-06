@@ -1716,6 +1716,126 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "pokemon-promo-cards-explained",
+    title: "Pokémon Promo Cards Explained: A Collector's Guide for Europe",
+    description:
+      "Promo Pokémon cards come from sealed products and events, not booster packs. Here is what they are and how European collectors can buy them well.",
+    date: "2026-12-06",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      {
+        type: "p",
+        text: "Most Pokémon cards come out of booster packs, but some of the most talked-about cards never do. Promo cards are released outside the normal booster-pack route: they arrive inside sealed collections, alongside special products, or through events and promotions. If you collect in Europe, you will meet promos in English and in other European language editions, sealed and loose, at prices that range from pocket money to serious money. This guide explains what promo cards are, where they come from, and how to buy them without overpaying or guessing.",
+      },
+      {
+        type: "h2",
+        text: "What is a promo card?",
+      },
+      {
+        type: "p",
+        text: "A promo card is a Pokémon card released as a promotion rather than as part of a regular expansion's booster packs. The word promo is short for promotional. Some promos feature artwork you cannot pull from a pack, while others use familiar artwork with a special stamp, finish or numbering that marks them as the promotional version. Because they are distributed differently, promo cards are usually identified by their own numbering or promotion marking rather than by a place in a booster set. When you see a listing, the exact promo version matters: two cards with the same character and similar artwork can be different releases with different values.",
+      },
+      {
+        type: "h2",
+        text: "Where promo cards come from",
+      },
+      {
+        type: "p",
+        text: "Promos reach collectors through a few common routes. Knowing the route tells you what to expect: whether the card should arrive sealed, whether it came with other products, and how easy it is to replace if a copy arrives damaged.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sealed collections and boxes: many sealed Pokémon products include a promo card alongside booster packs and extras. The promo is part of the product, so a sealed copy should still be inside its original packaging.",
+          "Tins and special products: some tins and gift-style products are built around a featured promo card, with packs included as well.",
+          "Events and organized play: promos are also given out through events and organized play, so copies often reach the market loose, from collectors who attended.",
+          "Retail and magazine promotions: from time to time, promos are tied to a specific shop, magazine or promotion, which can make one language edition easier to find than another.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Distribution changes over time and differs by country and language, so treat any single route as an example, not a rule. The listing should tell you which release you are buying. If it does not, ask before you pay.",
+      },
+      {
+        type: "h2",
+        text: "Promo cards vs regular set cards",
+      },
+      {
+        type: "p",
+        text: "The difference is distribution first and everything else second. A regular set card is pulled from booster packs and belongs to a numbered expansion. A promo is released through a promotion and identified as that promotional version. That is why collectors describe promos by their release as much as by the character on the card. It also means condition and completeness are judged differently: a promo that was issued sealed inside a product matters most to many collectors when it is still sealed, while a loose promo is judged on its condition like any other single card.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Check the card name, number and any promotion marking against the listing.",
+          "Confirm the language edition: English and other European language promos are different releases.",
+          "For sealed promos, confirm the outer packaging is intact and matches the product described.",
+          "For loose promos, use the same condition checks as for any single card.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Sealed promos vs loose promos",
+      },
+      {
+        type: "p",
+        text: "Buying a promo still sealed inside its original product gives you certainty about where the card has been. The packaging protects the card, and you know it has not been handled, played with or stored badly. The trade-off is price and flexibility: sealed products cost more than the loose card alone, and opening the product to reach the promo ends its sealed status. A loose promo costs less and fits straight into a binder, but its condition depends entirely on how previous owners treated it. Neither route is wrong. Decide whether you are collecting the sealed product, the card itself, or both, and buy accordingly.",
+      },
+      {
+        type: "h2",
+        text: "Buying promo cards in Europe",
+      },
+      {
+        type: "p",
+        text: "Europe is a multilingual market, and promos make that especially visible. The same character can exist as an English promo and as promos in other European languages, and availability differs because promotions are often organized by country or language. Prices differ between editions for the same reason. Before comparing two listings, confirm they describe the same release: same card, same numbering, same language, same sealed or loose status. A cheaper listing is often simply a different edition.",
+      },
+      {
+        type: "p",
+        text: "Then compare the full delivered cost, not only the card price. Add shipping for the whole order, check whether import tax is included in the price or payable by you later, and convert currencies honestly if a listing is not priced in euros. Single promo cards should travel sleeved and supported, and sealed products should be packed so corners and wrap survive the post. A seller with clear photos, an accurate description, published shipping and returns policies and a way to contact them is worth more than a small saving from a seller with none of those things.",
+      },
+      {
+        type: "h2",
+        text: "What promo cards are worth collecting",
+      },
+      {
+        type: "p",
+        text: "There is no fixed price list for promos, and no honest guide can promise that a card will rise in value. What collectors pay depends on the character, the artwork, the release, the language edition, the condition and how many copies are available. Promos tied to a single country or a short promotion can be harder to find in other editions, which is why edition matters so much in Europe. The safest approach is the one that works across collecting: buy the promos you genuinely want in your collection, in the edition and condition you want, at a delivered price you are comfortable with. If a card later becomes more valuable, that is a bonus, not the plan.",
+      },
+      {
+        type: "links",
+        items: [
+          { label: "Pokémon Card Rarities Explained: What the Symbols Mean", href: "/blog/pokemon-card-rarities-explained" },
+          { label: "Pokémon Card Condition Guide: What Near Mint, Lightly Played and Heavily Played Really Mean", href: "/blog/pokemon-card-condition-guide" },
+          { label: "Buying Pokémon Cards in Europe: How to Compare the Full Delivered Cost", href: "/blog/buying-pokemon-cards-in-europe" },
+          { label: "Sealed Pokémon TCG Products Explained: Booster Boxes vs Elite Trainer Boxes", href: "/blog/pokemon-booster-box-vs-elite-trainer-box" },
+        ],
+      },
+      {
+        type: "h2",
+        text: "A simple promo-card checklist",
+      },
+      {
+        type: "ul",
+        items: [
+          "Identify the exact release: card, numbering, language edition and sealed or loose status.",
+          "Compare listings only when every one of those details matches.",
+          "Add shipping and check the import tax position to get the full delivered cost.",
+          "Judge loose promos by condition, and sealed promos by the state of the packaging.",
+          "Keep your order confirmation until the card arrives and you have checked it.",
+          "Ask the seller about anything unclear before you pay.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The bottom line",
+      },
+      {
+        type: "p",
+        text: "Promo cards are Pokémon cards released through promotions instead of booster packs, and that single fact explains most of what makes them interesting: their own numbering, their sealed and loose forms, and their different language editions across Europe. Collect them well by identifying the exact release first, comparing delivered costs second, and letting price come last. Do that, and the promo you add to your binder is the one you meant to buy, in the edition you wanted, at a total you understood before you paid.",
+      },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
