@@ -29,13 +29,19 @@ const nextConfig = {
   },
 
   async redirects() {
-    return CATEGORY_PAGES.map((slug) => ({
+    return [
+      {
+        source: "/blog/buying-pokemon-cards-usa-canada",
+        destination: "/blog/buying-pokemon-cards-in-europe",
+        permanent: true,
+      },
+      ...CATEGORY_PAGES.map((slug) => ({
       source: "/shop",
       has: [{ type: "query", key: "category", value: `^${slug}$` }],
       missing: FILTER_PARAMS.map((key) => ({ type: "query", key })),
       destination: `/${slug}`,
       permanent: true,
-    }));
+    }))];
   },
 };
 
