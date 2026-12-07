@@ -1836,6 +1836,90 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-to-sell-pokemon-cards-in-europe",
+    title: "How to Sell Your Pokémon Cards in Europe: A Practical Guide",
+    description:
+      "Selling Pokémon cards in Europe? Sort honestly, price from real sales and pick the right channel. Here is how to sell singles, bulk and sealed product well.",
+    date: "2026-12-07",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      {
+        type: "p",
+        text: "At some point, most collectors look at their binders and boxes and ask the same question: should I sell some of this? Duplicates pile up, tastes change, and a collection that started as a hobby can quietly turn into a shelf of cards worth real money. Selling in Europe is straightforward once you know the steps, but a good sale usually comes down to preparation: sorting honestly, pricing from real sales rather than hopeful listings, and choosing the channel that fits what you are selling.",
+      },
+      { type: "h2", text: "Start by sorting what you actually have" },
+      {
+        type: "p",
+        text: "Before you list anything, sort the cards into three piles: cards you want to keep, cards worth selling one by one, and bulk cards that are only worth selling together. Most collections are mostly bulk: common and uncommon cards from recent sets that sell for very little individually but still have value as a lot. The cards worth selling singly are usually the rare, holographic, ultra rare and special-art cards, plus older cards in good condition. Sealed product is a separate category: an unopened box or tin should stay sealed, because opening it to sell the contents almost always earns less.",
+      },
+      { type: "h2", text: "Work out what your cards are worth" },
+      {
+        type: "p",
+        text: "The most common pricing mistake is copying the highest asking price you can find. A listing price is only what one seller hopes to get; it tells you nothing about what buyers actually pay. Look instead at recently completed sales for the same card: the same set, the same card number, the same language and the same condition. Prices vary between language editions in Europe, so an English copy and a German or French copy of the same card can sell for different amounts. Condition changes the price more than anything else: a card with whitened edges, a crease or a scuffed surface sells for far less than a clean copy.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Identify each card exactly: set name, card number, language edition and whether it is a regular, reverse holographic or special version.",
+          "Check recently sold listings, not asking prices, and compare cards in the same condition as yours.",
+          "For valuable cards, consider professional grading only after checking whether graded copies of that card sell for more than the grading cost.",
+          "Remember that the price you see is not the price you keep: platform fees, payment fees and postage all come out of it.",
+        ],
+      },
+      { type: "h2", text: "Where to sell in Europe" },
+      {
+        type: "p",
+        text: "Europe gives you several good routes, and the right one depends on what you are selling and how much effort you want to spend. A local card shop will often buy collections outright or take cards in trade: it is the fastest option, but a shop has to resell at a profit, so it will offer less than a private buyer would pay. Online marketplaces built for trading cards, such as Cardmarket, reach collectors across Europe and let you set your own prices, but they charge fees and you handle every message, parcel and return yourself. General marketplaces reach an even wider audience and can be good for unusual or high-value cards, with fees to match. Collector groups and local events can work well for bulk lots, especially when you can hand the cards over in person and skip postage altogether.",
+      },
+      { type: "h2", text: "Selling to a shop or selling it yourself" },
+      {
+        type: "p",
+        text: "If you sell to a shop, expect an offer well below the total of your individual card prices. That gap is not a trick: the shop pays you immediately, takes on the work of listing and storing the cards, and carries the risk that some of them take months to sell. Selling yourself usually earns more per card, but the work is yours: photographs, descriptions, messages from buyers, packing and posting. A practical middle ground is common: sell the valuable singles yourself, where the extra effort pays, and sell the bulk and the low-value cards to a shop or as one lot, where it does not.",
+      },
+      { type: "h2", text: "Price to sell, not to sit" },
+      {
+        type: "p",
+        text: "A card priced far above recent sales will sit unsold, and relisting it week after week costs time and, on some platforms, fees. Price at or just below the level similar cards actually sold for, and you will usually sell faster and with fewer messages from buyers trying to negotiate. For lots, price the whole lot, not the sum of its best cards: buyers pay for convenience, and the bulk cards inside a lot are worth very little each. Be honest in the description, too. A card described as near mint that arrives with edge wear will come back to you as a dispute, and a reputation for honest grading is worth more than one sale.",
+      },
+      { type: "h2", text: "Pack and post like a collector" },
+      {
+        type: "p",
+        text: "How you pack a card is part of the sale. A single card should travel in a penny sleeve inside a toploader or card saver, taped at the top so it cannot slide out, inside a rigid mailer or between pieces of card. Never send a card loose in a plain envelope: it will bend, and the buyer will ask for a refund. Sealed products need a sturdy outer box with padding so corners and wrap survive the journey. Take clear photos of valuable cards before you post them, front and back.",
+      },
+      { type: "h2", text: "Getting paid safely in Europe" },
+      {
+        type: "p",
+        text: "Within Europe, a SEPA bank transfer is the usual way to be paid for a private sale: it moves euros between European bank accounts, usually within a day or two, and there is no currency conversion to worry about. On a marketplace, use the platform's own payment system, because that is what gives you seller protection and a record of the sale. Be cautious with any buyer who asks you to move the payment off the platform or send the card before payment has cleared. Keep a simple record of what you sold, to whom, for how much and when it was posted. If you sell regularly or in volume, check your local tax rules: an occasional sale from a personal collection is usually treated differently from running a trading business.",
+      },
+      {
+        type: "links",
+        items: [
+          { label: "Pokémon Card Condition Guide: What Near Mint, Lightly Played and Heavily Played Really Mean", href: "/blog/pokemon-card-condition-guide" },
+          { label: "How Pokémon Card Grading Works: PSA, BGS and CGC Explained", href: "/blog/pokemon-card-grading-explained" },
+          { label: "Buying Pokémon Cards in Europe: How to Compare the Full Delivered Cost", href: "/blog/buying-pokemon-cards-in-europe" },
+          { label: "How to Organize Your Pokémon Card Collection: Binders, Sorting and Storage Tips", href: "/blog/how-to-organize-pokemon-card-collection" },
+        ],
+      },
+      { type: "h2", text: "A simple selling checklist" },
+      {
+        type: "ul",
+        items: [
+          "Sort first: keepers, singles worth selling one by one, bulk lots, and sealed product that stays sealed.",
+          "Identify each valuable card exactly and price it from recently sold listings in the same condition and language.",
+          "Choose the channel that fits: a shop for speed, a marketplace for the best price, in person for bulk.",
+          "Deduct fees, payment costs and postage before deciding whether a sale is worth it.",
+          "Pack every card as if it were going into your own collection, and ship tracked.",
+          "Use SEPA or the platform's payment system, and keep a record of every sale.",
+        ],
+      },
+      { type: "h2", text: "The bottom line" },
+      {
+        type: "p",
+        text: "Selling your Pokémon cards in Europe comes down to three habits: sort honestly, price from real sales, and choose the channel that matches how much time you want to spend. A shop buys quickly and pays less, a marketplace pays more and asks more of you, and an honest description with careful packaging keeps buyers happy whichever route you choose. Sell the cards you no longer want, keep the ones you love, and use what you earn to fund the next part of your collection.",
+      },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
