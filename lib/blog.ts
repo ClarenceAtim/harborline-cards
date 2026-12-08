@@ -1920,6 +1920,86 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-to-trade-pokemon-cards-safely-in-europe",
+    title: "How to Trade Pokémon Cards Safely in Europe: A Practical Guide",
+    description:
+      "Trading Pokémon cards in Europe can grow your collection without spending much, but only if you trade safely. Here is how to value cards fairly, pick the right trading partner and avoid the common scams.",
+    date: "2026-12-08",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      {
+        type: "p",
+        text: "Trading is the oldest way to build a Pokémon collection. Collectors have swapped duplicates at shops, schools and tournaments for decades, and the habit is still alive across Europe today. A good trade can turn cards you no longer want into cards you actually need, without spending money. A bad trade can cost you a valuable card, a friendship or both. The difference usually comes down to preparation: knowing what your cards are worth, trading with the right people and checking every card first.",
+      },
+      { type: "h2", text: "How trading differs from buying and selling" },
+      {
+        type: "p",
+        text: "In a sale, one side sets a price and the other pays it. In a trade, both sides have to agree that what they are giving up is worth what they are getting. That makes fairness the whole point: a trade only works when both people walk away happy. Trading is slower than buying, because each card has to be valued, compared and checked, but it is more efficient: instead of selling a card, waiting for payment and then buying another, you swap directly and skip the fees, the postage and the waiting. Trading is also a social hobby in a way that buying is not: regular trading partners often tell you about new sets, local tournaments and good deals.",
+      },
+      { type: "h2", text: "Value every card before you trade it" },
+      {
+        type: "p",
+        text: "The most common trading mistake is valuing cards by what you paid for them or what you hope they are worth. Neither matters. What matters is what the card sells for right now, in its current condition and language edition. Check recently sold listings for the exact card: same set, same card number, same language and same condition. A card with edge whitening or a small crease is worth far less than a clean copy, and language editions sell for different amounts in Europe. Agree on one valuation source, such as recent sales on a European marketplace, before negotiating, so both sides work from the same numbers. If one card is worth more than the other, make up the difference with extra cards or a small cash top-up, agreed in advance.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Identify each card exactly: set, card number, language edition and version.",
+          "Price from recently sold listings in the same condition, not asking prices.",
+          "Agree on one valuation source before you start swapping cards.",
+          "Settle any value gap with extra cards or a cash top-up agreed in advance.",
+        ],
+      },
+      { type: "h2", text: "Where to trade Pokémon cards in Europe" },
+      {
+        type: "p",
+        text: "Local game shops are the safest place to start. Many shops in Europe run weekly trading nights or league evenings where collectors meet, and trading on the premises means you can inspect every card under good light before agreeing. Card shows and conventions are another good option: a room full of collectors means more choice, and busy public venues make dishonest behaviour much less likely. Online, trading communities on social media and forums connect collectors across Europe, but they need more care: check a trader's history, feedback and references first, and be wary of brand-new accounts with no trading record. Some European marketplaces also support trades or have active trading communities attached to them, giving you a record of the deal and a way to report problems.",
+      },
+      { type: "h2", text: "Trading in person vs trading by post" },
+      {
+        type: "p",
+        text: "In-person trading is almost always the better option, especially when you are starting out. You can look at each card front and back, check it against a light for bends and creases, and confirm it is genuine before the trade is final. Meet in a public place with other collectors around, such as a card shop or an event, and bring sleeves and toploaders so cards change hands protected. Postal trading can work well between experienced collectors who already trust each other, but it carries real risk: one side sends first and hopes the other follows through. If you do trade by post, agree in writing on exactly which cards are included, their condition and the value of each, send with tracking, and photograph every card before packing it. Never agree to send your cards first unless you know the trader well and have traded with them before.",
+      },
+      { type: "h2", text: "Red flags and scams to watch for" },
+      {
+        type: "p",
+        text: "Most bad trades are not elaborate scams: they are careless or dishonest descriptions. A card described as near mint that arrives with whitened edges, a crease or a scuffed surface is the most common problem, so check condition yourself and never accept a description without clear photos of the front and back. Fake cards are another risk, especially for popular and high-value cards: learn the signs, such as wrong colours, blurry text, a missing texture pattern and a card that feels too light or too glossy. Be cautious with any trader who pressures you to decide quickly, refuses to show clear photos, keeps changing which cards are included, or asks you to send first with no track record. A trader who will not meet in public, will not use tracked postage or will not agree the terms in writing is telling you something. Walk away from that trade: there will always be another.",
+      },
+      { type: "h2", text: "Pack traded cards like you would pack a sale" },
+      {
+        type: "p",
+        text: "A trade is not finished until both sides have received their cards in the condition they were promised. Each card should travel in a penny sleeve inside a toploader or card saver, taped at the top so it cannot slide out, inside a rigid mailer or between pieces of card. Never send a card loose in a plain envelope: it will bend, and a bent card turns a friendly trade into a dispute. Sealed products need a sturdy outer box with padding so the wrap and corners survive the journey. Tracked postage is worth the extra cost on anything valuable, and it protects both sides if a parcel goes missing. Take clear photos of the cards before you post them, and keep the tracking number until your trading partner confirms the cards arrived safely.",
+      },
+      {
+        type: "links",
+        items: [
+          { label: "How to Spot Fake Pokémon Cards: A Buyer's Guide", href: "/blog/how-to-spot-fake-pokemon-cards" },
+          { label: "Pokémon Card Condition Guide: What Near Mint, Lightly Played and Heavily Played Really Mean", href: "/blog/pokemon-card-condition-guide" },
+          { label: "How to Sell Your Pokémon Cards in Europe: A Practical Guide", href: "/blog/how-to-sell-pokemon-cards-in-europe" },
+          { label: "How Pokémon Card Grading Works: PSA, BGS and CGC Explained", href: "/blog/pokemon-card-grading-explained" },
+        ],
+      },
+      { type: "h2", text: "A simple trading checklist" },
+      {
+        type: "ul",
+        items: [
+          "Value every card from recently sold listings in the same condition and language.",
+          "Agree on one valuation source with your trading partner before negotiating.",
+          "Trade in person at a shop or event when you can, and inspect every card.",
+          "Get clear photos of both sides of every card before agreeing a postal trade.",
+          "Agree in writing on the cards, their condition, the values and who sends first.",
+          "Pack every card in a sleeve and toploader inside a rigid mailer, and send tracked.",
+          "Walk away from any trader who pressures you or will not agree terms in writing.",
+        ],
+      },
+      { type: "h2", text: "The bottom line" },
+      {
+        type: "p",
+        text: "Trading is one of the best ways to grow a collection in Europe: you turn duplicates and cards you no longer want into the cards you actually need, and you meet other collectors along the way. It works when both sides are honest about condition, agree on values from real sales and check every card first. Trade in person when you can, use tracked postage and clear photos when you cannot, and never let excitement or pressure rush you past the checks. A trade you walk away from costs you nothing; a trade you rush can cost you a card you will miss.",
+      },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
