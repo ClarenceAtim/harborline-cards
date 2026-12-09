@@ -2000,6 +2000,64 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "how-to-buy-pokemon-cards-at-card-shows-europe",
+    title: "How to Buy Pokémon Cards at Card Shows and Events in Europe",
+    description:
+      "Card shows and events are one of the best places to buy Pokémon cards in Europe. Here is how to prepare, check cards in person and spot a good deal.",
+    date: "2026-12-09",
+    shopLink: { label: "Browse sealed Pokémon cards", href: "/shop" },
+    body: [
+      { type: "p", text: "Buying Pokémon cards online is convenient, but a card show is something different. You can hold the card in your hand, check its condition under a good light, talk to the seller face to face and walk away with the card the same day. Across Europe, card shops, collector fairs, conventions and local meetups all run regular events where sellers set up tables full of singles, sealed product and supplies. With a little preparation, a card show can be the best place to find the cards you actually want." },
+      { type: "h2", text: "Why buy at a card show instead of online?" },
+      { type: "p", text: "The biggest advantage is that you can inspect everything before you pay. Photos can hide edge wear, print lines and light scratches, but in person you can tilt a card under the light and see exactly what you are buying. There is no shipping wait and no risk of a parcel arriving damaged. You also get to talk to sellers who know the hobby: many will tell you honestly whether a card is a good buy for your collection or your deck. And because sellers bring stock they have not listed online, you can find cards that simply never appear on a website." },
+      { type: "h2", text: "Before you go: set a budget and a want list" },
+      { type: "p", text: "Card shows are exciting, and it is easy to overspend. Before you leave home, decide how much you are willing to spend in total and write down the cards you are actually looking for, with the maximum price you would pay for each. Check recent sold prices for those cards in the same condition and language, so you have a realistic sense of what they are worth. A short want list keeps you focused: it stops you buying the first shiny card you see and helps you walk past tables that do not have what you need." },
+      { type: "h2", text: "What to bring" },
+      {
+        type: "ul",
+        items: [
+          "Cash in euros. Many sellers at European card shows prefer cash, and some smaller tables do not take cards at all. Bring a mix of notes so you can pay exact amounts.",
+          "Penny sleeves and toploaders. Protect every card you buy the moment it changes hands, so it stays in the condition you paid for.",
+          "Your phone, so you can check recent sold prices for a card before you agree to a price.",
+          "A binder with your trade cards, if you want to trade as well as buy. Many sellers will trade, and it can stretch your budget further.",
+          "A small bag or backpack to carry sealed products and supplies safely home.",
+        ],
+      },
+      { type: "h2", text: "How to check a card before you buy" },
+      { type: "p", text: "Take your time with every card, especially the expensive ones. Look at the front and the back under a good light and check the edges and corners for whitening, the surface for scratches and print lines, and the card for any bends or creases. Ask the seller if you can take the card out of its sleeve to look at it properly: a serious seller will not mind. For popular and high-value cards, check the signs of a genuine card, such as sharp text, correct colours, the right texture pattern on the card surface and a weight and feel that matches a card you already know is real. If something feels off, or the seller will not let you inspect the card, walk away. There will always be another copy." },
+      { type: "h2", text: "How to negotiate fairly" },
+      { type: "p", text: "Most prices at a card show are negotiable, but a fair offer works much better than a low one. Start from the real market value, based on recent sold listings for the same card in the same condition and language, not from the cheapest listing you can find. A polite offer slightly below the asking price is normal, and sellers often accept it, especially if you are buying several cards at once. Bundling is a good tactic: ask for a better price on three or four cards together, since the seller saves time and gets a bigger sale. Never pressure a seller or point out flaws to push the price down aggressively. If you cannot agree, thank them and move on. Good sellers remember polite buyers, and you may meet them at the next event." },
+      { type: "h2", text: "Buying sealed product at events" },
+      { type: "p", text: "Card shows are also a good place to buy sealed products such as booster packs, booster boxes and Elite Trainer Boxes. Check the wrap carefully before you buy: it should be tight, clean and undamaged, with no signs of resealing, tears or loose ends. Compare the price with what you would pay online, including delivery and any import charges, because a slightly higher price at a show can still be a fair deal when there is no shipping to pay. Buy sealed product only from sellers you trust, and be cautious with loose packs or single boosters sold without their original box, since these carry a higher risk of having been searched or resealed." },
+      { type: "h2", text: "Red flags to watch for" },
+      { type: "p", text: "Most sellers at European card shows are honest collectors and shop owners, but a few warning signs are worth knowing. Be cautious if a seller has no prices displayed and quotes a different price depending on who is asking, if they rush you or will not let you inspect a card properly, or if a high-value card is priced far below every other seller in the room. Vague answers about where a card came from, or a refusal to show the back of a card, are also reasons to walk away. Trust your judgement: if a deal feels wrong, it probably is, and there will be another table with the card you want." },
+      {
+        type: "links",
+        items: [
+          { label: "How to Spot Fake Pokémon Cards: A Buyer's Guide", href: "/blog/how-to-spot-fake-pokemon-cards" },
+          { label: "Pokémon Card Condition Guide: What Near Mint, Lightly Played and Heavily Played Really Mean", href: "/blog/pokemon-card-condition-guide" },
+          { label: "Buying Pokémon Cards in Europe: How to Compare the Full Delivered Cost", href: "/blog/buying-pokemon-cards-in-europe" },
+          { label: "How to Trade Pokémon Cards Safely in Europe: A Practical Guide", href: "/blog/how-to-trade-pokemon-cards-safely-in-europe" },
+        ],
+      },
+      { type: "h2", text: "A simple card-show checklist" },
+      {
+        type: "ul",
+        items: [
+          "Set your budget and write down your want list with maximum prices.",
+          "Check recent sold prices for the cards on your list before you go.",
+          "Bring euros in cash, sleeves, toploaders and a bag for your purchases.",
+          "Inspect every card front and back under good light before you pay.",
+          "Negotiate politely from real market values, and bundle cards for a better price.",
+          "Check sealed product wrap carefully and compare with online delivered prices.",
+          "Walk away from any seller who rushes you or will not let you inspect a card.",
+        ],
+      },
+      { type: "h2", text: "The bottom line" },
+      { type: "p", text: "A card show is one of the most enjoyable ways to buy Pokémon cards in Europe: you see the cards in person, meet other collectors and often find things you would never come across online. Go with a budget, a want list and a sense of what your cards are really worth, check every card carefully, and negotiate fairly. The best finds at a show are rarely the cheapest cards on the table: they are the right cards, in the condition you expected, bought from a seller you would happily buy from again." },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
