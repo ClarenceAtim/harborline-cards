@@ -2058,6 +2058,53 @@ export const posts: Post[] = [
       { type: "p", text: "A card show is one of the most enjoyable ways to buy Pokémon cards in Europe: you see the cards in person, meet other collectors and often find things you would never come across online. Go with a budget, a want list and a sense of what your cards are really worth, check every card carefully, and negotiate fairly. The best finds at a show are rarely the cheapest cards on the table: they are the right cards, in the condition you expected, bought from a seller you would happily buy from again." },
     ],
   },
+  {
+    slug: "how-to-build-your-first-pokemon-tcg-deck",
+    title: "How to Build Your First Pokémon TCG Deck: A Beginner's Guide",
+    description:
+      "Building your first Pokémon TCG deck is simpler than it looks. Here is how a 60-card deck works, what ratio to start with and how to buy the cards you need in Europe.",
+    date: "2026-12-10",
+    shopLink: { label: "Browse Pokémon singles and sealed cards", href: "/shop" },
+    body: [
+      { type: "p", text: "Opening packs is fun, but playing the game is where a Pokémon TCG collection really comes alive. A deck is simply the 60 cards you play with, and building your first one is easier than it looks. You do not need rare or expensive cards to start: a clear plan, a sensible mix of card types and a few games of practice will get you a deck that works. Here is how to put one together, step by step." },
+      { type: "h2", text: "What goes into a Pokémon TCG deck?" },
+      { type: "p", text: "Every standard deck has exactly 60 cards, made up of three types. Pokémon are the cards that attack and take prizes. Trainer cards support your strategy: they let you draw cards, search your deck, heal your Pokémon or switch your Active Pokémon. Energy cards are attached to your Pokémon to pay for their attacks. A good deck balances all three, so you can set up your attacker, keep drawing the cards you need and pay for attacks turn after turn." },
+      { type: "h2", text: "Step 1: Pick a Pokémon to build around" },
+      { type: "p", text: "Start with one Pokémon you enjoy playing, or one with attacks you understand. Look at its attack costs and damage: a good main attacker should be able to attack regularly without needing too many Energy cards attached. Check what type it is, because that decides which Energy your deck will use. For a first deck, a single Energy type is much easier to manage than two or three, since every Energy card you draw will be useful. Choose a Pokémon whose attacks and Energy costs feel straightforward, and build the rest of the deck around supporting it." },
+      { type: "h2", text: "Step 2: Add supporting Pokémon" },
+      { type: "p", text: "Your main attacker rarely works alone. You will need its earlier stages if it evolves, plus a few supporting Pokémon that help you set up. A common approach is to run several copies of the cards you need most: for example, four copies of your main attacker and three or four of its basic form, so you actually find them during a game. One-of cards look tempting, but you will rarely draw them when it matters. A few support Pokémon that draw cards, search your deck or stall while you set up can make the whole deck run more smoothly." },
+      { type: "h2", text: "Step 3: Choose your Trainer cards" },
+      { type: "p", text: "Trainer cards are what make a deck consistent. The most important are the ones that help you draw cards and search your deck for the Pokémon and Energy you need. Without them, you will often sit with a hand full of cards you cannot use. Add cards that let you switch your Active Pokémon, heal damage or disrupt your opponent, but keep the focus on drawing and searching first. As a rule of thumb, Trainer cards should be the biggest group in your deck, because they are the cards that keep everything moving." },
+      { type: "h2", text: "Step 4: Get your Energy right" },
+      { type: "p", text: "Energy is the fuel for your attacks, and the wrong amount is one of the most common beginner mistakes. Too little and your attacker sits ready but unable to attack; too much and you draw Energy instead of the Pokémon and Trainers you need. Start with enough Energy to cover your main attacker's costs comfortably, and match the Energy type to your Pokémon. If your deck uses only one type, every Energy card you draw is usable, which keeps the deck simple and reliable. After a few games you will know whether you need one or two more, or one or two fewer." },
+      { type: "h2", text: "A simple starting ratio" },
+      {
+        type: "ul",
+        items: [
+          "Around 15 to 20 Pokémon, including your main attacker, its evolution line and a few support Pokémon.",
+          "Around 28 to 32 Trainer cards, with most of them helping you draw cards or search your deck.",
+          "Around 10 to 14 Energy cards, all matching the type your main attacker needs.",
+          "These numbers are a starting point, not a rule. Adjust them after you play: if you keep missing your attacker, add more Pokémon; if you run out of steam, add more draw support.",
+        ],
+      },
+      { type: "h2", text: "Test it, then adjust" },
+      { type: "p", text: "No deck is finished on the first try. Play a few games against a friend, at a local league or online, and pay attention to what goes wrong. Do you keep drawing Energy when you need a Pokémon? Do you set up too slowly? Does your attacker get stuck without enough Energy? Each problem points to a small change: swap a card, add a copy of a card you keep missing, or cut a card that never gets played. Keep notes on the changes you make and how the deck feels after each one. A deck you have tested and tuned yourself will always play better than a list you copied without understanding it." },
+      { type: "h2", text: "Where to buy the cards you need in Europe" },
+      { type: "p", text: "Once you know what your deck needs, buying singles is usually the cheapest way to get exactly those cards, rather than hoping to pull them from packs. Check the condition and language of each card before you buy, and compare the full delivered price in euros, including shipping, since a cheap card with expensive delivery is not a bargain. Sealed products such as booster packs and boxes are better for building a collection and for the fun of opening packs, but for a deck you want to play with, singles give you the exact cards you need. Buy from sellers you trust, and if you are buying several cards, check whether ordering them together saves on delivery." },
+      { type: "h2", text: "Common beginner mistakes to avoid" },
+      {
+        type: "ul",
+        items: [
+          "Running too many one-of cards. Consistency beats variety: several copies of the cards you need matter more than a little bit of everything.",
+          "Skipping draw and search support. A deck without them stalls, no matter how strong the attacker is.",
+          "Ignoring Energy costs. If your main attack needs three Energy and your deck cannot supply it quickly, the card will rarely attack.",
+          "Copying a tournament list without understanding it. Competitive decks assume a level of play and card knowledge that takes time to build; start simple and learn why each card is there.",
+          "Forgetting to practise. A deck only improves when you play it, spot its weak turns and make small changes.",
+        ],
+      },
+      { type: "p", text: "Building a deck is part of the hobby, and it gets easier every time. Start with a Pokémon you like, keep the mix simple, buy the singles you actually need, and let a few games show you what to change. Your first deck does not need to win tournaments: it needs to work, to be fun to play, and to teach you how the game fits together. The next one will be better, and the one after that better still." },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
