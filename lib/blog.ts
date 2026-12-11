@@ -2105,6 +2105,48 @@ export const posts: Post[] = [
       { type: "p", text: "Building a deck is part of the hobby, and it gets easier every time. Start with a Pokémon you like, keep the mix simple, buy the singles you actually need, and let a few games show you what to change. Your first deck does not need to win tournaments: it needs to work, to be fun to play, and to teach you how the game fits together. The next one will be better, and the one after that better still." },
     ],
   },
+  {
+    slug: "best-time-to-buy-pokemon-cards-europe",
+    title: "When Is the Best Time to Buy Pokémon Cards in Europe?",
+    description:
+      "Release-week hype, restocks and holiday demand move Pokémon card prices in Europe. Here is how to time a purchase and compare delivered costs in euros.",
+    date: "2026-12-11",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      { type: "p", text: "There is no single perfect day to buy Pokémon cards, and anyone who promises one is guessing. Prices in Europe move for understandable reasons, though: a new set launches, shops restock, a reprint arrives, players need cards for a tournament, or holiday gift buying picks up. Once you understand those moments, you can decide whether to buy now or wait, and compare offers fairly in euros." },
+      { type: "h2", text: "Release week: exciting, but rarely the cheapest" },
+      { type: "p", text: "The days around a new set release are usually the most expensive time to buy. Demand is at its highest, everyone wants to open the newest packs, and the most popular cards have only just started appearing on the market, so sellers have little competition. Sealed products can also sell out quickly in some shops, which pushes remaining stock up in price. Buying at release makes sense if opening packs early is part of the fun for you, or if you need specific cards for play right away. If your main goal is value, waiting is usually the calmer choice." },
+      { type: "p", text: "Prerelease events at local game stores are the one exception worth knowing about. They let you play with a new set before its official release in a friendly, sealed format, and the entry normally includes the cards you play with. Judge it as an experience, not a bargain hunt." },
+      { type: "h2", text: "A few weeks after release: the market settles" },
+      { type: "p", text: "Once a set has been out for a few weeks, far more packs have been opened and far more single cards are listed for sale. That extra supply is what brings prices down from their release-week peak, especially for playable cards that many people pulled but do not need. This is often the sweet spot for buying singles for a deck: the cards are available, several sellers compete for your order, and you can compare condition, language and delivery cost properly instead of grabbing the first listing you see." },
+      { type: "p", text: "Sealed product can settle too, but it behaves differently. Booster boxes and Elite Trainer Boxes stay desirable as long as people enjoy opening them, and once a set goes out of print, remaining sealed stock tends to become scarcer rather than cheaper. That is not a guarantee of rising prices, and sealed product is never a sure investment, but waiting forever is not a strategy either." },
+      { type: "h2", text: "Restocks and reprints: your second chance" },
+      { type: "p", text: "Popular Pokémon products are often restocked or reprinted while a set is still current. When a fresh wave reaches European shops, prices that had climbed during a shortage usually ease back, and products that were sold out reappear. If the box you want is listed everywhere at a steep premium, it is worth checking whether a restock is expected before paying it. Signing up for restock alerts at shops you trust, and checking back over a few weeks, costs nothing and can save a meaningful amount." },
+      { type: "p", text: "The same logic applies in reverse. When a set is clearly finished and no more is being printed, prices for its sealed products and its most loved cards can drift upward as supply shrinks. Nobody can time that perfectly, so treat it as a reason to buy what you actually want when the price is fair, not as a reason to speculate on boxes you do not care about." },
+      { type: "h2", text: "Tournament season and set rotation" },
+      { type: "p", text: "Players buy cards on a schedule too. Before big tournaments, the cards in winning decks become more sought after, and their prices can rise quickly. If you play competitively and need a specific card, buying earlier, before an event everyone is preparing for, is usually cheaper than buying the week of the tournament. If you only collect, those spikes are a good moment to wait rather than chase." },
+      { type: "p", text: "Set rotation matters as well. Each year, older sets leave the Standard format, which is the format most organised play uses. Cards that are only valuable because they are legal in Standard can become cheaper after rotation, while cards collectors love for their artwork often hold their appeal regardless of format. Knowing whether you are buying for play, for a binder, or for both helps you judge whether a price drop is a bargain or a warning." },
+      { type: "h2", text: "Holiday demand in Europe" },
+      { type: "p", text: "December is gift season across Europe, and sealed Pokémon products are popular gifts. That extra demand, combined with busy delivery networks, means popular boxes can sell out and shipping can take longer than usual. If you are buying a gift, ordering earlier in the season gives you more choice and calmer delivery times. If you are buying for yourself and nothing is urgent, waiting until the holiday rush passes can mean better availability and less competition for the same products." },
+      { type: "h2", text: "Compare the full delivered cost in euros" },
+      { type: "p", text: "Timing only helps if you compare prices properly. A lower headline price from a shop in another country can disappear once delivery is added, so always compare the total you will actually pay, in euros, including shipping. Check the language of the cards too: English cards are the most widely traded in Europe, but other language editions are sold in several countries, and a listing that looks cheap may simply be a different language edition than you expected. For singles, condition matters just as much, so read how the seller grades cards before you order." },
+      { type: "p", text: "Where the seller is based also matters. Orders within the European Union generally move without customs checks, while orders involving countries outside the EU, such as the United Kingdom, Switzerland or Norway, can involve customs handling, import charges and longer delivery times. That possible extra cost belongs in your comparison before you pay." },
+      { type: "h2", text: "A simple timing checklist" },
+      {
+        type: "ul",
+        items: [
+          "Buying singles for a deck? A few weeks after release, once supply has built up, is often the best value.",
+          "Buying sealed to open for fun? Buy when the delivered price in euros feels fair, and do not chase release-week premiums unless opening early matters to you.",
+          "Is the product sold out or priced far above similar offers? Check for restock alerts and wait for the next wave before paying a premium.",
+          "Buying a gift in December? Order earlier for better choice and calmer delivery.",
+          "Buying a card everyone needs for a tournament? Earlier is usually cheaper; buying after rotation can be cheaper still if you do not need it for Standard play.",
+          "Always compare the full delivered cost, the card language and, for singles, the condition, not just the headline price.",
+        ],
+      },
+      { type: "h2", text: "Buy what you will enjoy" },
+      { type: "p", text: "The best time to buy Pokémon cards in Europe is usually when three things line up: the product is available from a seller you trust, the full delivered price in euros is fair compared with other offers, and you actually want the cards. Chasing the absolute lowest price can mean missing the product entirely, while paying release-week premiums for everything adds up fast. A little patience after a launch, an eye on restocks, and honest comparison of delivered costs will serve most collectors and players far better than trying to predict the market." },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
