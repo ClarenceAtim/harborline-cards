@@ -2190,6 +2190,57 @@ export const posts: Post[] = [
       { type: "p", text: "A good price check does not need specialist tools. Identify the exact card or sealed product, judge condition honestly, look at recent sold prices, and compare the full delivered cost in euros from sellers you can verify. That routine protects you from the two most common mistakes in Europe: paying a premium for the wrong version of a card, and chasing a headline price that stops looking cheap once delivery, language or condition are taken into account. Take those few minutes before you buy, and you will collect with far fewer surprises." },
     ],
   },
+  {
+    slug: "how-to-complete-a-pokemon-card-set-europe",
+    title: "How to Complete a Pokémon Card Set: A Guide for European Collectors",
+    description:
+      "How to complete a Pokémon card set in Europe: define your goal, open packs early, buy singles late, trade duplicates and compare delivered costs in euros.",
+    date: "2026-12-13",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      { type: "p", text: "Completing a Pokémon card set is one of the most satisfying goals in collecting. Instead of chasing random cards, you work towards a clear finish line: every numbered card from one set, in the language and condition you have chosen, sitting in order in a binder. It is also a project that rewards planning. Without a plan, collectors often open too many packs early, duplicate the same common cards again and again, and then face a short list of expensive cards at the end with no budget left. This guide explains how to complete a set sensibly in Europe, compare costs in euros, and decide what 'complete' means for you before you spend." },
+      { type: "h2", text: "First, decide what a complete set means for you" },
+      { type: "p", text: "There is no single definition of a complete set, and choosing yours at the start prevents expensive surprises later. A basic set usually means one copy of each numbered card in the main set. A master set goes further and can include reverse holos, holo versions, secret rares and other variants, which can multiply both the number of cards and the cost. Some collectors also include promo cards connected to the set, while others keep promos separate." },
+      { type: "p", text: "Write your definition down before you buy anything. Decide the language, too. English cards are the most widely traded across Europe, but many collectors in Germany, France, Italy, Spain and other countries prefer their local language edition. Either choice is fine, but mixing languages by accident makes a binder feel unfinished and can make missing cards harder to find. Consistency matters more than which language you pick." },
+      { type: "h2", text: "Start with a checklist, not with packs" },
+      { type: "p", text: "Every set completion project should begin with a checklist. Use the set list from the player's guide in an Elite Trainer Box, a reputable card database, or the collector numbers printed on the cards themselves. Mark what you already own, and keep the list somewhere you can update on your phone when you are buying at a shop or card show." },
+      {
+        type: "ul",
+        items: [
+          "Record the collector number, card name and version for every card you need.",
+          "Note the condition you will accept, for example near mint only, or lightly played for expensive cards.",
+          "Track what you paid in euros, including delivery, so you know what the set is really costing.",
+          "Update the list as soon as cards arrive, not when you think you ordered them.",
+        ],
+      },
+      { type: "h2", text: "Open packs early, buy singles late" },
+      { type: "p", text: "The most cost-effective order is usually the opposite of what excitement suggests. Opening sealed packs and boxes is the fun way to start a set: you build the bulk of the commons, uncommons and regular rares quickly, enjoy the pulls, and generate trade stock. At that stage, almost every pack gives you something new." },
+      { type: "p", text: "As the set fills up, the maths changes. When you only need a handful of specific cards, the chance that a new pack contains one of them becomes small, so each pack is mostly duplicates. That is the moment to switch to buying single cards. Singles let you pay for exactly the card you need, in the condition and language you want, instead of gambling on packs. Many experienced collectors open sealed product while it is still adding plenty of new cards, then finish the last part of the set with singles and trades." },
+      { type: "h2", text: "Budget for the expensive cards first" },
+      { type: "p", text: "Almost every modern set has a small number of cards that cost far more than the rest, usually the most popular illustration and special illustration rares. Before you commit to completing a set, look at recent sold prices for its most expensive cards in Europe. If those few cards already exceed what you are willing to spend, consider a smaller goal, such as completing the main numbered set without the secret rares, or collecting only the artwork you love." },
+      { type: "h2", text: "Compare the full delivered cost in euros" },
+      { type: "p", text: "European collectors often buy from several countries, so the headline price is only part of the cost. Add delivery before you compare sellers, and think about how many cards you can combine into one order. Buying ten missing cards from one seller with one delivery charge is often cheaper than buying each card separately at a slightly lower price." },
+      { type: "p", text: "Where the seller is based matters as well. Orders within the European Union generally move without customs checks, while orders involving countries outside the EU, such as the United Kingdom, Switzerland or Norway, can involve customs handling, import charges and longer delivery times. Check the language edition and condition description on every listing, too. A card that looks cheap may be a different language, a reverse holo instead of the version you need, or in worse condition than the rest of your binder." },
+      { type: "h2", text: "Trade your duplicates" },
+      { type: "p", text: "Duplicates are not waste if you use them well. Other collectors are completing sets too, and a card you have three copies of may be the exact card someone else is missing. Trading in person at a local game store or card show lets both sides inspect condition before agreeing. Trading by post can work as well, but agree the condition, packaging and posting method clearly first, and start with smaller trades until you trust the other person." },
+      { type: "h2", text: "Protect the set as you build it" },
+      { type: "p", text: "A completed set deserves consistent protection. Sleeve valuable cards, use a good-quality binder with side-loading pages if you display the set, and handle cards by their edges with clean, dry hands. Keep the binder upright, out of direct sunlight, and away from damp rooms. If you keep the most valuable cards in rigid holders instead of the binder, leave a placeholder or a note in the empty slot so the set still reads as complete." },
+      { type: "h2", text: "Know when to stop, pause or change the goal" },
+      { type: "p", text: "Set completion should stay enjoyable. If the last few cards become far more expensive than expected, pausing is a valid decision. Prices change after reprints and restocks, and a set that is out of reach this year may look different later. Equally, if you realise you only love the artwork of certain Pokémon, a themed collection may make you happier than a strict numbered set." },
+      {
+        type: "ul",
+        items: [
+          "Define complete before you start: basic set, master set, language and condition.",
+          "Build the bulk with sealed packs while most pulls are still new to you.",
+          "Switch to singles and trades for the final cards instead of chasing them in packs.",
+          "Budget for the most expensive cards before you are committed.",
+          "Compare full delivered costs in euros, including delivery and any possible customs charges.",
+          "Keep a live checklist so you never buy the same missing card twice.",
+        ],
+      },
+      { type: "p", text: "Completing a Pokémon set in Europe is part collecting, part budgeting and part patience. Choose your definition, open packs while they are still efficient, buy the exact singles you need at the end, and compare every offer by its full delivered cost in euros. Do that, and the moment you slide the final card into its binder slot will feel earned rather than expensive." },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
