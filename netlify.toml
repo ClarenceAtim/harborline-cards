@@ -1,0 +1,7 @@
+# FALLBACK ONLY: Harborline on Netlify if Render free proves unusable.
+# Do not run both stores on one Netlify Free team (300 credits/month total).
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
