@@ -2241,6 +2241,68 @@ export const posts: Post[] = [
       { type: "p", text: "Completing a Pokémon set in Europe is part collecting, part budgeting and part patience. Choose your definition, open packs while they are still efficient, buy the exact singles you need at the end, and compare every offer by its full delivered cost in euros. Do that, and the moment you slide the final card into its binder slot will feel earned rather than expensive." },
     ],
   },
+  {
+    slug: "pre-ordering-pokemon-cards-in-europe",
+    title: "Pre-Ordering Pokémon Cards in Europe: How Allocations, Deposits and Release Dates Work",
+    description:
+      "Pre-ordering Pokémon cards in Europe explained: allocations, deposits, price locks, release-day shipping and the questions to ask before you pay in euros.",
+    date: "2026-12-14",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      { type: "p", text: "When a popular new Pokémon set is announced, the first question many European collectors ask is where they can pre-order it. Pre-ordering can secure a booster box, Elite Trainer Box or collection box at a known price before release day, which is especially useful for sets that sell out quickly. But a pre-order is not the same as buying stock already on a shelf. Shops often take orders before they know exactly how much product they will receive, and the details vary from seller to seller. This guide explains how pre-orders usually work in Europe and the questions to ask before you pay in euros." },
+      { type: "h2", text: "What a pre-order actually is" },
+      { type: "p", text: "A pre-order is an order placed before a product's release date, for stock the seller expects to receive. You are reserving a place in that seller's queue rather than buying a box that already exists in their warehouse. That distinction matters because the seller is relying on deliveries from distributors, and those deliveries can arrive late, in smaller quantities than hoped, or occasionally not at all for the most in-demand products." },
+      { type: "p", text: "Sellers handle this differently. Some only list quantities they are confident they will receive; others take more orders than they expect to fill and cancel the ones they cannot cover. A trustworthy listing explains whether your order is guaranteed, what happens if the seller is short, and how and when you would be refunded." },
+      { type: "h2", text: "Allocations: why shops cannot always order more" },
+      { type: "p", text: "Pokémon products reach European shops through distributors, and for popular sets the available stock is shared out rather than simply ordered on demand. This sharing-out is called allocation. A shop may ask its distributor for a certain number of booster boxes and be allocated fewer, based on factors the shop does not control. That is why a product can sell out everywhere at once, and why a shop that took your pre-order in good faith may still be unable to supply every customer." },
+      { type: "p", text: "Allocation also explains purchase limits. Limiting each customer to one or two boxes spreads limited stock across more collectors. It can feel frustrating, but it is usually a sign the seller is trying to be fair with stock they cannot replace." },
+      { type: "h2", text: "Deposits, full payment and price locks" },
+      { type: "p", text: "Payment terms are where pre-orders differ most, so read them before you commit. The common models are paying in full when you order, paying a deposit with the balance due before shipping, or reserving now and paying when the stock arrives. Paying in full months ahead means your money is tied up the longest, so the seller's reliability matters most in that case. A small deposit or pay-on-arrival reservation keeps your risk lower, but may also mean your place in the queue is less firm — ask." },
+      {
+        type: "ul",
+        items: [
+          "Is the price locked at the amount you order at, or can it change before release?",
+          "How much is due now: nothing, a deposit, or the full amount in euros?",
+          "If the seller cannot supply your order, do you get an automatic full refund, and how quickly?",
+          "Can you cancel before release, and is any deposit refundable if you do?",
+          "Are delivery costs included, or added when the order ships?",
+        ],
+      },
+      { type: "p", text: "A price lock cuts both ways: it protects you if prices rise, but if the set is widely available and prices fall, you may pay more than the release-week price. Decide in advance whether certainty or the lowest possible price matters more." },
+      { type: "h2", text: "Release dates and when your order ships" },
+      { type: "p", text: "A release date is the day a product officially goes on sale, and sellers are generally expected not to ship pre-orders so that they arrive before that date. In practice, many European shops dispatch pre-orders on or just before release day, so your parcel may arrive a few days after the set is on shop shelves, depending on the carrier and the distance. If having the product on release day itself matters to you, buying in person from a local game store may suit you better than a posted pre-order." },
+      { type: "p", text: "Release dates can also move if production or shipping is delayed, and your pre-order simply waits. Check how the seller communicates updates so their messages actually reach you." },
+      { type: "h2", text: "Choose your language edition carefully" },
+      { type: "p", text: "Europe is not one card market. Pokémon products are printed in several European languages as well as English, and a pre-order listing should state exactly which language edition you are reserving. English editions are the most widely traded across Europe, while local-language editions suit collectors who prefer them and can sometimes be easier to find locally. What matters is that the edition matches what you collect and play with, so confirm the language before you pay rather than assuming from the product photo, which is often a generic image." },
+      { type: "h2", text: "Compare the full delivered cost, as always" },
+      { type: "p", text: "Pre-order prices are easy to compare badly. One seller's headline price in euros may exclude delivery, while another includes it. Orders within the European Union generally move without customs checks, while orders involving countries outside the EU, such as the United Kingdom, Switzerland or Norway, can involve customs handling, import charges and longer delivery times. Add delivery and any possible import costs to the product price, in euros, before deciding which pre-order is actually cheaper." },
+      { type: "p", text: "Be realistic about very low prices, too. A pre-order far below every other European seller can be a genuine promotion, but it can also mean orders the seller cannot fill. Check for real contact details, a track record, and a payment method with a clear record you could dispute." },
+      {
+        type: "links",
+        items: [
+          { label: "Buying Pokémon Cards in Europe: How to Compare the Full Delivered Cost", href: "/blog/buying-pokemon-cards-in-europe" },
+          { label: "When Is the Best Time to Buy Pokémon Cards in Europe?", href: "/blog/best-time-to-buy-pokemon-cards-europe" },
+          { label: "How to Check Pokémon Card Prices in Europe Before You Buy", href: "/blog/how-to-check-pokemon-card-prices-europe" },
+          { label: "Sealed Pokémon TCG Products Explained: Booster Boxes vs Elite Trainer Boxes", href: "/blog/pokemon-booster-box-vs-elite-trainer-box" },
+        ],
+      },
+      { type: "h2", text: "A pre-order checklist for European collectors" },
+      {
+        type: "ul",
+        items: [
+          "Confirm the exact product, set and language edition you are reserving.",
+          "Check whether your order is guaranteed or depends on the seller's allocation.",
+          "Read the payment terms: amount due now, price lock, cancellation and refund rules.",
+          "Add delivery in euros, and consider customs if the seller is outside the EU.",
+          "Note the release date and the seller's expected dispatch timing.",
+          "Keep your order confirmation and payment record until the parcel arrives.",
+          "Order from sellers with real contact details and a track record you can verify.",
+        ],
+      },
+      { type: "h2", text: "The bottom line" },
+      { type: "p", text: "Pre-ordering Pokémon cards in Europe is a sensible way to secure a popular set at a known price, as long as you understand what you are buying: a place in a seller's queue, subject to allocation, with payment and refund terms that differ from shop to shop. Ask how much is due now, whether the price is locked, what happens if stock runs short, and when orders actually ship. Compare the full delivered cost in euros, confirm the language edition, and keep your records. Do that, and release day becomes something to look forward to rather than a source of surprises." },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
