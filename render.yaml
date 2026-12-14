@@ -1,0 +1,39 @@
+# Harborline Cards on Render Free (free-host migration prep, 2026-12-14).
+# Vercel ignores this file, so it is safe to merge to main later.
+# Free web service: sleeps after 15 min idle (~1 min wake), 750 instance
+# hours/month per workspace, 5 GB bandwidth/month on Hobby workspace,
+# 500 build minutes/month. No card needed if no payment method is added:
+# Render suspends instead of billing when free limits run out.
+services:
+  - type: web
+    name: harborline-cards
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci && npm run build
+    startCommand: npx next start -H 0.0.0.0 -p $PORT
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SITE_URL
+        value: https://tradingcardstore.shop
+      # Fill these in the Render dashboard (sync: false = never in git).
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: SELLER_EMAIL
+        sync: false
+      # After the service exists, set this to the Render deploy hook URL
+      # (Settings -> Deploy Hook). Admin product/blog saves POST to it to
+      # rebuild the catalog, exactly as the Vercel hook did.
+      - key: VERCEL_DEPLOY_HOOK_URL
+        sync: false
