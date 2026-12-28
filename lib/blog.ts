@@ -3032,6 +3032,73 @@ export const posts: Post[] = [
       { type: "p", text: "A Pokémon Ultra Premium Collection is worth buying in Europe when you genuinely want the whole package: promo cards you would buy as singles, accessories you will use or display, and booster packs from expansions you actually want to open, in a language that suits you, at a delivered cost in euros that still makes sense after postage. It is poor value when you only want the packs, only want one promo, or when a vague listing hides what is really inside. Value the promos first, check the packs, confirm the seal, do the delivered-cost maths, and an Ultra Premium Collection can be what it promises to be: the centrepiece box of a collection, bought with your eyes open." },
     ],
   },
+  {
+    slug: "buying-pokemon-mini-tin-europe",
+    title: "Buying a Pokémon Mini Tin in Europe: Is It Worth It?",
+    description:
+      "Buying a Pokémon Mini Tin in Europe? Check the packs, artwork, language, seal and delivered cost in euros before you order one.",
+    date: "2026-12-28",
+    shopLink: { label: "Browse sealed Pokémon TCG products", href: "/pokemon" },
+    body: [
+      { type: "p", text: "A Pokémon Mini Tin is one of the smallest sealed products in the Pokémon TCG range: a pocket-sized metal tin, usually sold as part of a set of different artworks, with a small number of booster packs inside. That small size is exactly what makes it appealing in Europe. It is an easy gift, an easy add-on to a larger order, and a way to open a couple of packs without committing to a booster box. It is also easy to overpay for, because postage on a single small tin can quietly eat the value. Before you order, it helps to check what is actually inside, which artwork you are getting, and what the tin costs once it is delivered to your door in euros." },
+      { type: "h2", text: "What is inside a Pokémon Mini Tin?" },
+      { type: "p", text: "Exact contents change between releases, so read the listing for the specific tin rather than assuming from a previous one. Mini Tins commonly contain two booster packs, and many also include a sticker sheet, an art card, a coin or a similar small extra, but the extras and the pack expansions are not the same every time. Some Mini Tins are tied to a particular expansion, while others mix packs from recent sets. The artwork on the lid matters too: Mini Tins are usually released in several designs that can be displayed together, and collectors often want one specific design rather than a random one. If the listing does not name the design, the packs and the language, ask before you pay." },
+      { type: "h2", text: "Do the cost-per-pack maths first" },
+      { type: "p", text: "Because a Mini Tin holds so few packs, the maths is simple and worth doing honestly. Take the delivered price in euros, subtract whatever value you genuinely put on the tin itself and any extras, then divide what is left by the number of packs. Compare that figure with what the same packs cost loose, in a blister pack or in a booster bundle from a European seller. If the packs inside are from expansions you actually want to open, a small premium for the tin can make sense. If the packs are from a set you do not collect, or the premium is large, you are paying for packaging rather than cards." },
+      { type: "h2", text: "The tin itself is part of the value" },
+      { type: "p", text: "Unlike a booster pack, a Mini Tin does not disappear when you open it. Collectors use the tins to store dice, coins, damage counters or a small stack of sleeved cards, and display the lids as a set. That reuse is a real part of what you are buying, so it is fair to count it, but only if you will actually use or display it. If the tin will go straight into a drawer, value it at nothing and judge the purchase on the packs alone. Condition matters for the same reason: dents, scratches and a damaged seal reduce both display appeal and resale value, so check whether the listing describes the tin as sealed and undamaged, especially when you are buying it as a gift." },
+      { type: "h2", text: "Check the artwork, set and card language" },
+      { type: "p", text: "Three details cause most Mini Tin disappointments. First, the design: if you are completing a set of artworks or buying a favourite Pokémon, confirm you can choose the design rather than receiving one at random. Second, the packs: confirm which expansions the booster packs come from, because a tin built around one set may still contain packs from another. Third, the language: Pokémon cards are printed in several European languages as well as English, and a tin bought for a player or a young collector should match the language they read. A listing that hides any of these three is a listing to skip until the seller answers." },
+      {
+        type: "links",
+        items: [
+          { label: "Buying a Pokémon Tin in Europe: Is It Worth It?", href: "/blog/buying-pokemon-tin-europe" },
+          { label: "Buying Loose Pokémon Booster Packs in Europe: What to Check", href: "/blog/buying-loose-pokemon-booster-packs-europe" },
+          { label: "Buying Pokémon Blister Packs in Europe: Is It Worth It?", href: "/blog/buying-pokemon-blister-packs-europe" },
+          { label: "How to Choose Pokémon Cards as a Gift: A Guide for Every Collector", href: "/blog/pokemon-cards-gift-guide" },
+        ],
+      },
+      { type: "h2", text: "Postage can decide the purchase in Europe" },
+      { type: "p", text: "A single Mini Tin is light, but European postage is rarely priced by weight alone. Ordering one tin on its own can mean paying a delivery charge that is large compared with the price of the tin, while adding it to a bigger order, or buying several designs together, spreads that charge across more product. Compare the full delivered cost in euros, including postage and, for orders from outside the EU, any VAT or import charges that may apply on arrival. A tin that looks cheap in a listing can stop looking cheap once delivery is added, and a slightly higher-priced tin from a seller in your own country can be the better deal overall." },
+      { type: "h2", text: "Mini Tin, regular tin or blister pack?" },
+      {
+        type: "ul",
+        items: [
+          "Choose a Mini Tin if you want a small gift, a display piece, or a couple of packs plus a tin you will reuse.",
+          "Choose a regular Pokémon tin if you want more packs and usually a promo card in a larger collectible tin.",
+          "Choose a blister pack or loose packs if you only care about opening packs for the lowest cost per pack.",
+          "Choose a booster bundle or booster box if you plan to open many packs from the same expansion.",
+        ],
+      },
+      { type: "p", text: "None of these is automatically better than the others. The right choice depends on whether you value the tin, the promo cards, the number of packs, or simply the lowest delivered cost per pack." },
+      { type: "h2", text: "When a Mini Tin is worth it, and when it is not" },
+      {
+        type: "ul",
+        items: [
+          "Buy one if you like the artwork, want the packs inside, and will use or display the tin afterwards.",
+          "Buy one as a gift when presentation matters, and match the card language to the person receiving it.",
+          "Buy several together if you are collecting the designs, so one postage charge covers the set.",
+          "Skip it if you only want cheap packs, because loose packs or a bundle will normally cost less per pack.",
+          "Skip any listing that will not confirm the design, the pack expansions, the language, or that the tin is sealed.",
+        ],
+      },
+      { type: "h2", text: "A Mini Tin checklist for European buyers" },
+      {
+        type: "ul",
+        items: [
+          "Confirm the exact product name, the lid design, and whether you can choose that design.",
+          "Check how many booster packs are inside, which expansions they come from, and what extras are included.",
+          "Work out your cost per pack after giving the tin and extras only the value you will really get from them.",
+          "Verify the card language matches the collector or player who will open the packs.",
+          "Confirm the tin is factory sealed and undamaged, especially for a gift or a display set.",
+          "Compare the delivered cost in euros, including postage, VAT and any import charges.",
+          "Buy from a seller with clear descriptions, real reviews and a returns policy.",
+        ],
+      },
+      { type: "h2", text: "The bottom line" },
+      { type: "p", text: "A Pokémon Mini Tin is worth buying in Europe when you want the whole small package: artwork you like, booster packs from expansions you want to open, extras you will keep, and a tin you will reuse or display, at a delivered cost in euros that still makes sense after postage. It is poor value when you only want the packs, when a single-tin postage charge swallows the saving, or when a vague listing hides the design, packs or language. Check the contents, choose your design, do the cost-per-pack maths, and a Mini Tin can be exactly what it should be: a small, satisfying sealed purchase bought with your eyes open." },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
