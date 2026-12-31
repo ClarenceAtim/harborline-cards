@@ -3213,6 +3213,66 @@ export const posts: Post[] = [
       { type: "p", text: "A Pokémon booster box case is worth buying in Europe when it is the right set in the right language, when the box count and seal are confirmed, when the delivered cost per booster box in euros beats or matches buying boxes singly, and when you have a clear plan to open, share or store it. It is poor value when the listing is vague about contents or language, when import charges erase the saving, or when you really only wanted one box or a few specific cards. Check the exact product, do the per-box delivered maths, and a case can be a satisfying sealed purchase bought with your eyes open." },
     ],
   },
+  {
+    slug: "buying-graded-pokemon-cards-europe",
+    title: "Buying Graded Pokémon Cards in Europe: What to Check Before You Order",
+    description:
+      "Buying graded Pokémon cards in Europe? Check the label, certification number, slab condition and full delivered cost in euros before you order.",
+    date: "2026-12-31",
+    shopLink: { label: "Browse sealed boxes", href: "/shop" },
+    body: [
+      { type: "p", text: "A graded Pokémon card comes sealed in a hard plastic case, often called a slab, with a label showing the card details and the grade it received from a grading company. Buying graded cards in Europe can be a sensible way to buy a card in a stated condition, especially for older, rarer or more expensive cards where condition makes a big difference. It can also be an expensive mistake if you pay a premium for the wrong grade, the wrong version of a card, or a slab you have not checked properly. This guide explains what to verify before you order, how to compare the full delivered cost in euros, and when a raw, ungraded card may be the better buy." },
+      { type: "h2", text: "What the grade does and does not tell you" },
+      { type: "p", text: "Grading companies assess a card and assign a numeric grade, commonly on a scale up to 10, based on factors such as centering, corners, edges and surface. A higher grade generally means the card was judged to be in better condition, and for sought-after cards that can mean a much higher price. The grade is an opinion given at the time of grading, not a guarantee that every buyer will value the card the same way. Two cards with the same grade can look slightly different, which is why clear photos of the actual slab still matter." },
+      { type: "p", text: "The label is just as important as the number. It should identify the set, card name and number, any variant or language, and a certification number. Read every line before you pay. A small difference in the label, such as a different set symbol, a first edition marking, a holo pattern or a language, can mean you are looking at a different card from the one you thought you were buying. If the listing title and the label disagree, ask the seller to explain before you order, not after the card arrives." },
+      { type: "h2", text: "Check the certification number first" },
+      { type: "p", text: "Most established grading companies let you look up a certification number on their website. Use that lookup before you buy. The record should match the card in the photos: the same card, set, grade and label details. If the number cannot be found, or the record describes a different card, stop and ask questions. A mismatch can be a listing error, but it can also be a warning sign, and there is no reason to take the risk when the check takes a minute." },
+      { type: "p", text: "While you are there, look at the population report if one is available. That shows how many copies of that card the company has graded at each grade. Population figures do not set a price on their own, because demand matters just as much, but they help you understand whether a high grade is genuinely scarce or fairly common." },
+      { type: "h2", text: "Inspect the slab as well as the card" },
+      { type: "p", text: "Ask for sharp, straight-on photos of the front and back of the exact slab you will receive, not a stock image. Look at the card inside for centering and any visible marks, and look at the case itself for cracks, deep scratches or signs that it may have been opened or tampered with." },
+      {
+        type: "ul",
+        items: [
+          "Front and back photos of the actual slab, with the label fully readable.",
+          "A close view of the certification number so you can verify it yourself.",
+          "Honest notes about scratches, cracks or clouding on the case.",
+          "Confirmation of the card language and any variant shown on the label.",
+          "The seller's packing method for a hard case in transit.",
+        ],
+      },
+      { type: "h2", text: "Compare the full delivered cost in euros" },
+      { type: "p", text: "Graded cards are often listed by sellers in different countries and currencies, so the headline price is rarely the full story. Convert the price into euros and add postage, any import VAT or customs charges that may apply when the card enters your country, and any payment or currency conversion fees. A card that looks cheaper from outside Europe can end up costing more once those charges are added, and it can take longer to arrive. Comparing delivered totals in euros is the only fair way to choose between listings." },
+      { type: "p", text: "Payment method matters too. For higher-value cards, use a payment route that gives you a clear record of the transaction and some protection if the card never arrives or is not as described. Be cautious with requests to move off a marketplace to pay in a way that leaves you with no recourse. A trustworthy seller should be comfortable answering questions about the card, the slab and how it will be shipped before you pay." },
+      { type: "h2", text: "Graded or raw: which makes sense for you?" },
+      { type: "p", text: "Buying graded makes most sense when condition is central to the card's value, when you want a display piece with a known grade, or when you are buying a card you cannot inspect in person and want an independent assessment. It makes less sense for inexpensive modern cards where the grading premium is larger than the value of the card itself, or for cards you want to play with, since a slabbed card cannot go into a deck. If you simply like the artwork, a clean raw copy in a sleeve and toploader often gives you the same enjoyment for far less money." },
+      { type: "h2", text: "Shipping and returns for a slabbed card" },
+      { type: "p", text: "A slab is rigid, which protects the card well, but it can still crack if it is dropped or crushed. The card should travel in a padded outer package with enough protection that the case cannot move around or take a direct impact. For valuable cards, tracked and insured shipping is worth discussing with the seller before you order, and you should keep photos of the package and slab when it arrives in case you need to make a claim." },
+      {
+        type: "links",
+        items: [
+          { label: "How Pokémon Card Grading Works: PSA, BGS and CGC Explained", href: "/blog/pokemon-card-grading-explained" },
+          { label: "Pokémon Card Condition Guide: What Near Mint, Lightly Played and Heavily Played Really Mean", href: "/blog/pokemon-card-condition-guide" },
+          { label: "How to Check Pokémon Card Prices in Europe Before You Buy", href: "/blog/how-to-check-pokemon-card-prices-europe" },
+          { label: "Buying Pokémon Cards in Europe: How to Compare the Full Delivered Cost", href: "/blog/buying-pokemon-cards-in-europe" },
+        ],
+      },
+      { type: "h2", text: "A graded card checklist for European buyers" },
+      {
+        type: "ul",
+        items: [
+          "Read the full label and confirm the set, variant and language.",
+          "Look up the certification number and match it to the photos.",
+          "Check the population report to judge how scarce the grade is.",
+          "Inspect front and back photos for card condition and case damage.",
+          "Work out the delivered cost in euros, including postage and import charges.",
+          "Use a payment method with a clear record and buyer protection.",
+          "Confirm tracked, insured shipping and the returns terms before ordering.",
+        ],
+      },
+      { type: "h2", text: "The bottom line" },
+      { type: "p", text: "Buying graded Pokémon cards in Europe is worth it when the card, grade and certification all check out, the slab itself is undamaged, and the delivered cost in euros compares well with other copies of the same card in the same grade. It is poor value when the label does not match the listing, the certification cannot be verified, or import charges quietly erase the saving. Verify the number, study the photos, do the delivered-cost maths, and a graded card can be a confident, satisfying addition to your collection." },
+    ],
+  },
 ];
 
 export const sortedPosts = () => [...posts].sort((a, b) => b.date.localeCompare(a.date));
